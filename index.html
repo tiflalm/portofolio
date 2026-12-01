@@ -836,8 +836,7 @@
                     </div>
                     <div class="spec-box">
                         <strong>Video Documentation</strong>
-                        <video controls preload="metadata" style="width:100%;max-height:260px;border-radius:8px;margin-top:8px;background:#090d16;">
-                            <source src="line-follower-digital.mp4" type="video/mp4">
+                        <video id="videoDigital" src="line-follower-digital.mp4" controls playsinline preload="auto" style="width:100%;max-height:260px;border-radius:8px;margin-top:8px;background:#090d16;">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -852,8 +851,7 @@
                     </div>
                     <div class="spec-box">
                         <strong>Video Documentation</strong>
-                        <video controls preload="metadata" style="width:100%;max-height:260px;border-radius:8px;margin-top:8px;background:#090d16;">
-                            <source src="line-follower-analog.mp4" type="video/mp4">
+                        <video id="videoAnalog" src="line-follower-analog.mp4" controls playsinline preload="auto" style="width:100%;max-height:260px;border-radius:8px;margin-top:8px;background:#090d16;">
                             Your browser does not support the video tag.
                         </video>
                     </div>
@@ -1683,7 +1681,12 @@ ALTER TABLE Pengurus_Kost ADD
                     return;
                 }
 
-                if (e.target.closest('#openLineFollowerModal')) { openModal(lineFollowerModal); return; }
+                if (e.target.closest('#openLineFollowerModal')) {
+                    openModal(lineFollowerModal);
+                    const vidDigital = document.getElementById('videoDigital');
+                    if (vidDigital) vidDigital.load();
+                    return;
+                }
                 if (e.target.closest('#openSibukuModal')) { openModal(sibukuModal); return; }
                 if (e.target.closest('#openColorModal')) { openModal(colorModal); return; }
                 if (e.target.closest('#openNeiraModal')) { openModal(neiraModal); return; }
@@ -1697,14 +1700,20 @@ ALTER TABLE Pengurus_Kost ADD
                     const digView = document.getElementById('lfDigitalView');
                     const anaView = document.getElementById('lfAnalogView');
                     const descEl = document.getElementById('lineFollowerTabDesc');
+                    const vidDigital = document.getElementById('videoDigital');
+                    const vidAnalog = document.getElementById('videoAnalog');
+
                     if (lineFollowerModal) lineFollowerModal.querySelectorAll('video').forEach(v => v.pause());
+
                     if (lfMode === 'digital') {
                         if (digView) digView.style.display = 'block';
                         if (anaView) anaView.style.display = 'none';
+                        if (vidDigital) vidDigital.load();
                         if (descEl) descEl.textContent = 'Photo & video documentation of the Digital Line Follower (PID + Bluetooth).';
                     } else {
                         if (digView) digView.style.display = 'none';
                         if (anaView) anaView.style.display = 'block';
+                        if (vidAnalog) vidAnalog.load();
                         if (descEl) descEl.textContent = 'Photo & video documentation of the Analog Line Follower (LM324 Comparator).';
                     }
                     return;
