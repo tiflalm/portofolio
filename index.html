@@ -3,540 +3,1807 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thiflah Sa'diyah Alma Sholihah - Personal Portfolio</title>
-    <!-- Fonts -->
+    <title>Thiflah Sa'diyah Alma Sholihah | IT Support | Technical Support | IT Infrastructure & Networking | Computer Vision & AI</title>
+    <meta name="description" content="Interactive Portfolio of Thiflah Sa'diyah Alma Sholihah - IT Support, Technical Support, IT Infrastructure & Networking, Computer Vision & AI.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=25">
 </head>
 <body>
 
-    <!-- Navigation Header -->
+    <!-- Top Glass Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand-wrapper">
-                <a href="#" class="nav-brand">TSAS<span>.dev</span></a>
-                <span class="status-badge"><span class="status-dot"></span> Available for Opportunities</span>
+            <div class="nav-left">
+                <a href="#" class="brand">TSAS<span>.dev</span></a>
+                <span class="availability-pill"><span class="pulse-dot"></span> Open to Opportunities</span>
             </div>
-            <ul class="nav-links">
+            <ul class="nav-menu" id="navMenu">
                 <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#awards">Awards</a></li>
-                <li><a href="#contact" class="nav-btn">Contact</a></li>
+                <li><a href="#impact">Selected Work</a></li>
+                <li><a href="#experience">Career Explorer</a></li>
+                <li><a href="#stack">Tech Stack</a></li>
+                <li><a href="#credentials">Credentials</a></li>
+                <li><a href="#lets-talk" class="nav-cta">Let's Talk</a></li>
             </ul>
+            <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- Hero Section with Recruiter Role Lens -->
     <header class="hero">
-        <div class="container hero-grid">
-            <div class="avatar-wrapper">
-                <img src="https://lh3.googleusercontent.com/d/1RK4xgKJOUnvhTyLE5zBZ_kh1P7fIqriR" alt="Thiflah Sa'diyah Alma Sholihah" class="avatar" id="profileImg">
-            </div>
-            <div class="hero-content">
-                <div class="hero-tag">Welcome to my portfolio</div>
-                <h1 id="name">Thiflah Sa'diyah Alma Sholihah</h1>
-                <h2 class="subtitle" id="title">IT Support | Electrical & System Engineer | Computer Vision Specialist & AI Enthusiast</h2>
-                
-                <p class="hero-desc" id="heroDesc">Computer Technology graduate from Telkom University, possessing strong technical foundations in system maintenance, troubleshooting, network security, and AI development.</p>
-            
-                <div class="contact-pills">
-                    <a href="mailto:difla78@gmail.com" class="pill"><i class="fa-solid fa-envelope"></i> <span id="email">difla78@gmail.com</span></a>
-                    <span class="pill"><i class="fa-solid fa-location-dot"></i> Jombang, Jawa Timur, Indonesia</span>
-                    <span class="pill pill-highlight"><i class="fa-solid fa-graduation-cap"></i> GPA 3.88/4.00 (Cum Laude)</span>
+        <div class="hero-grid-bg"></div>
+        <div class="container hero-layout">
+            <div class="hero-main">
+                <div class="role-lens-bar">
+                    <span class="lens-label"><i class="fa-solid fa-sliders"></i> Recruiter View:</span>
+                    <button type="button" class="lens-btn active" data-lens="all">Full Profile</button>
+                    <button type="button" class="lens-btn" data-lens="support">IT & Technical Support</button>
+                    <button type="button" class="lens-btn" data-lens="infra">Infra & Networking</button>
+                    <button type="button" class="lens-btn" data-lens="ai">Computer Vision & AI</button>
                 </div>
-            
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
-                    <a href="#projects" class="btn btn-secondary"><i class="fa-solid fa-diagram-project"></i> View Projects</a>
+
+                <h1>Thiflah Sa'diyah Alma Sholihah</h1>
+                <p class="hero-headline" id="dynamicHeadline">
+                    IT Support | Technical Support | IT Infrastructure & Networking | Computer Vision & AI
+                </p>
+                <p class="hero-pitch" id="dynamicPitch">
+                    Computer Technology graduate experienced in <strong>IT streaming support (Detikcom)</strong>, electrical & smart building systems, and <strong>real-time Computer Vision AI</strong>.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#lets-talk" class="btn btn-primary">
+                        <i class="fa-regular fa-comments"></i> Start a Conversation
+                    </a>
+                    <a href="https://drive.google.com/file/d/1EgSrKGLJMkCGb7YULeL7pdUg0SaINBpw/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <i class="fa-solid fa-file-pdf"></i> View / Download CV (PDF)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Interactive Executive Profile Card -->
+            <div class="hero-profile-card">
+                <div class="profile-top">
+                    <img src="https://lh3.googleusercontent.com/d/1RK4xgKJOUnvhTyLE5zBZ_kh1P7fIqriR" alt="Thiflah Sa'diyah Alma Sholihah" class="profile-photo">
+                    <div class="profile-badges">
+                        <span class="mini-badge gold"><i class="fa-solid fa-certificate"></i> Patent EC002026058674</span>
+                        <span class="mini-badge blue"><i class="fa-solid fa-shield-halved"></i> HCIA-Security 1000/1000</span>
+                        <span class="mini-badge green"><i class="fa-solid fa-award"></i> Huawei ICT 3rd Winner</span>
+                    </div>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">3.88<small>/4.00</small></span>
+                        <span class="stat-desc">Cum Laude GPA</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">100+</span>
+                        <span class="stat-desc">Students/Batch Mentored</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">24+</span>
+                        <span class="stat-desc">Global & National Certs</span>
+                    </div>
+                </div>
+                <div class="profile-location">
+                    <i class="fa-solid fa-location-dot"></i> Jombang / South Jakarta • Available On-Site, Hybrid & Remote
                 </div>
             </div>
         </div>
     </header>
 
     <main class="container">
-        <!-- About Section -->
+        <!-- SECTION 1: CRISP ABOUT / CORE VALUE PROPOSITION -->
         <section id="about" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-user"></i> About Me</h2>
-            <div class="card about-card" id="aboutText">
-                Computer Technology graduate from Telkom University with a 3.88/4.00 GPA, I possess strong technical foundations in system maintenance, troubleshooting, and network security, backed by a Google IT Support certification. I have successfully maintained 99,9% uptime for high-traffic live broadcasts at PT Trans Digital Media and resolved 95% of technical network issues as a laboratory coordinator. My expertise includes hardware/software configuration, remote management, and AI development, such as a drowsiness detection system with 91% accuracy. I am deeply interested in a career within IT Support and AI Engineering to enhance corporate technology infrastructure through innovative and efficient smart systems.
+            <div class="section-head">
+                <span class="eyebrow">01 / About Me</span>
+                <h2>What I Bring to Your Team</h2>
+                <p class="about-lead">
+                    I bridge hardware, networks, and intelligent software solving live operational bottlenecks on-site while building scalable automation and AI systems.
+                </p>
             </div>
-        </section>
 
-        <!-- Education Section -->
-        <section id="education" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
-            <div class="grid-layout">
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Diploma III - Computer Technology</h3>
-                            <div class="card-subtitle">Telkom University, Bandung</div>
-                        </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> August 2022 - July 2025</span>
-                    </div>
-                    <div class="card-body">
-                        <ul>
-                            <li>Graduated from Telkom University in 2025 with a GPA of 3.88/4.00 (Cum Laude).</li>
-                            <li>Final thesis focused on digital innovation and artificial intelligence.</li>
-                            <li>Developed expertise in computer vision, created driver drowsiness detection system.</li>
-                            <li>National champion in Huawei ICT Competition (Innovation Track) and Bank Indonesia Scholarship Awardee.</li>
-                            <li>Experience as exchange student at Batam State Polytechnic, honed cross-cultural skills.</li>
-                        </ul>
-                    </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-num">01</div>
+                    <h4>IT & Broadcast Troubleshooting</h4>
+                    <p>Hands-on incident resolution across Windows/Linux systems, live multi-platform encoders (vMix, OBS, Wirecast, ATEM), and 6 university computing labs.</p>
                 </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">MA - MIPA (Natural Sciences)</h3>
-                            <div class="card-subtitle">MAN 3 JOMBANG, Jombang</div>
-                        </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> July 2018 - May 2021</span>
-                    </div>
-                    <div class="card-body">
-                        <p>While attending MAN 3 Jombang, I actively participated in various extracurricular activities, particularly the Scouting program (mandatory) and the Paskibra. In Paskibra, I not only participated as a member but was also actively involved in leadership as the Logistics and Inventory Coordinator, responsible for managing equipment and supplies for activities.</p>
-                        <p>I was also involved in various Paskibra activities, such as joint Paskibra training sessions across Jombang and serving on the organizing committee for Paskibra training at the MA level across Jombang, which provided me with experience in team coordination and event management. Additionally, I helped initiate the team’s participation in a Paskibra competition, which was successfully proposed and approved by the school for the first time during our cohort.</p>
-                        <p>In addition to being active in organizations, I also participated in various online academic competitions as a way to develop my academic skills and competitiveness. These experiences have shaped me into a disciplined and responsible individual who is able to balance academic and non-academic activities.</p>
-                    </div>
+                <div class="about-card">
+                    <div class="about-num">02</div>
+                    <h4>Infrastructure, Security & IIoT</h4>
+                    <p>Certified in Huawei Security (1000/1000), Cisco CCNAv7, SNI ISO 45001:2018, and BNSP Electrical Power experienced in IPsec VPNs, SDP metering, and smart buildings.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-num">03</div>
+                    <h4>Applied Computer Vision & Data</h4>
+                    <p>Co-inventor of registered patent <strong>SIPEKA</strong> (YOLOv8 + Dlib at 4 ms latency) with proven field data accuracy across 327 BPS census records and 149,821.2 kWh industrial logs.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Experience Section -->
+        <!-- SECTION 2: SELECTED WORK & SIPEKA CASE STUDY + PRODUCTION TELEMETRY SIMULATOR -->
+        <section id="impact" class="section">
+            <div class="section-head">
+                <span class="eyebrow">02 / Selected Work & Technical Proof</span>
+                <h2>Featured Case Studies & Registered Patent</h2>
+                <p class="section-sub">Real systems built, deployed, and operated across computer vision AI, broadcast infrastructure, smart buildings, robotics, databases, electronics, and software engineering.</p>
+            </div>
+
+            <!-- Flagship SIPEKA Card with 4-Step Pipeline & Production-Accurate Simulator -->
+            <div class="sipeka-showcase">
+                <div class="sipeka-header">
+                    <div class="flagship-tags">
+                        <span class="badge-gold"><i class="fa-solid fa-certificate"></i> Registered Patent (April 2026) • EC002026058674</span>
+                        <span class="badge-blue"><i class="fa-solid fa-trophy"></i> 3rd Winner — Huawei ICT Competition 2024–2025 National Final</span>
+                    </div>
+                    <h3>Selected work: SIPEKA driver drowsiness detection</h3>
+                    <p class="sipeka-desc">
+                        A real-time prototype developed at the Embedded and Network System Laboratory and used as my final project. It placed 3rd in the Innovation Track at the Huawei ICT Competition 2024–2025 National Final and is listed as a patent (April 2026).
+                    </p>
+                </div>
+
+                <div class="sipeka-split">
+                    <!-- Left: 4-Step Engineering Pipeline + Metrics -->
+                    <div class="sipeka-left">
+                        <div class="steps-flow">
+                            <div class="flow-item">
+                                <span class="flow-num">1</span>
+                                <div>
+                                    <strong>Person & ROI detection</strong>
+                                    <p>YOLOv8n (<code>conf &gt; 0.5</code>) isolates the driver bounding box as a grayscale ROI.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <span class="flow-num">2</span>
+                                <div>
+                                    <strong>68-Landmark analysis</strong>
+                                    <p>Dlib extracts eye contours, mouth opening, and eye-center tilt angle inside the ROI.</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <span class="flow-num">3</span>
+                                <div>
+                                    <strong>Multi-modal fatigue decision</strong>
+                                    <p>Triggers when <code>EAR &lt; 0.25</code> (3s), <code>MAR &gt; 0.15</code> (5s), or <code>|Tilt| &gt; 15°</code> (60s).</p>
+                                </div>
+                            </div>
+                            <div class="flow-item">
+                                <span class="flow-num">4</span>
+                                <div>
+                                    <strong>Audio alarm & REST API</strong>
+                                    <p>Plays <code>music.wav</code> via Pygame and dispatches async JSON telemetry to the server.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="sipeka-metrics-row">
+                            <div class="s-stat">
+                                <strong>91%</strong>
+                                <span>accuracy</span>
+                            </div>
+                            <div class="s-stat">
+                                <strong>25 FPS</strong>
+                                <span>throughput</span>
+                            </div>
+                            <div class="s-stat">
+                                <strong>4 ms</strong>
+                                <span>per frame</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-pills">
+                            <span>Python</span><span>YOLOv8n</span><span>Dlib 68-Landmarks</span><span>OpenCV</span><span>PyTorch</span><span>REST API</span>
+                        </div>
+                    </div>
+
+                    <!-- Right: Production-Accurate Multi-Modal Simulator -->
+                    <div class="ear-demo-box" id="earDemoBox">
+                        <div class="ear-top">
+                            <div class="ear-header-row">
+                                <span class="ear-kicker"><i class="fa-solid fa-wave-square"></i> Interactive: SIPEKA Telemetry Simulator</span>
+                                <span class="ear-status normal" id="simStatusBadge">PENGEMUDI AMAN</span>
+                            </div>
+                            <p>Test the exact production thresholds from the Python pipeline (<code>EAR &lt; 0.25</code> for 3.0s, <code>MAR &gt; 0.15</code> for 5.0s, <code>|Angle| &gt; 15°</code> for 60s).</p>
+                        </div>
+
+                        <!-- Live OpenCV Frame Preview -->
+                        <div class="ear-readout-card">
+                            <div class="ear-visual">
+                                <svg viewBox="0 0 180 95" class="eye-svg" aria-hidden="true">
+                                    <g id="faceHeadGroup" transform="rotate(0 90 47)">
+                                        <rect x="28" y="6" width="124" height="83" rx="8" fill="none" stroke="rgba(59,130,246,0.45)" stroke-dasharray="4 3" stroke-width="1.2"/>
+                                        <path id="eyeLeftUpper" d="M 42 36 Q 60 22 78 36" fill="none" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+                                        <path id="eyeLeftLower" d="M 42 36 Q 60 50 78 36" fill="none" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+                                        <path id="eyeRightUpper" d="M 102 36 Q 120 22 138 36" fill="none" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+                                        <path id="eyeRightLower" d="M 102 36 Q 120 50 138 36" fill="none" stroke="#facc15" stroke-width="2.5" stroke-linecap="round"/>
+                                        <path id="mouthUpper" d="M 66 68 Q 90 64 114 68" fill="none" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/>
+                                        <path id="mouthLower" d="M 66 68 Q 90 72 114 68" fill="none" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/>
+                                    </g>
+                                </svg>
+                            </div>
+                            <div class="telemetry-readout">
+                                <div>EAR: <strong id="earValText">0.30</strong> <small>(thresh &lt; 0.25)</small></div>
+                                <div>MAR: <strong id="marValText">0.10</strong> <small>(thresh &gt; 0.15)</small></div>
+                                <div>Head Tilt: <strong id="tiltValText">0°</strong> <small>(thresh &gt; 15°)</small></div>
+                                <div class="alert-reason" id="alertReasonText">Condition: Normal alertness</div>
+                            </div>
+                        </div>
+
+                        <!-- 3 Sliders Matching Python Thresholds -->
+                        <div class="ear-controls-grid">
+                            <div class="control-row">
+                                <div class="slider-header">
+                                    <label for="earSlider">EAR (Eye Aspect Ratio)</label>
+                                    <span id="earTimerLabel">0.0s / 3.0s</span>
+                                </div>
+                                <input type="range" id="earSlider" min="0.10" max="0.40" step="0.01" value="0.30">
+                            </div>
+
+                            <div class="control-row">
+                                <div class="slider-header">
+                                    <label for="marSlider">MAR (Mouth Aspect Ratio)</label>
+                                    <span id="marTimerLabel">0.0s / 5.0s</span>
+                                </div>
+                                <input type="range" id="marSlider" min="0.05" max="0.40" step="0.01" value="0.10">
+                            </div>
+
+                            <div class="control-row">
+                                <div class="slider-header">
+                                    <label for="tiltSlider">Head Tilt Angle (°)</label>
+                                    <span id="tiltTimerLabel">0.0s / 60.0s</span>
+                                </div>
+                                <input type="range" id="tiltSlider" min="-30" max="30" step="1" value="0">
+                            </div>
+                        </div>
+
+                        <!-- Scenario Triggers -->
+                        <div class="sim-btn-group">
+                            <button type="button" class="microsleep-btn" id="simEyeBtn">
+                                <i class="fa-solid fa-eye-slash"></i> Simulate Closed Eyes (3s)
+                            </button>
+                            <button type="button" class="microsleep-btn secondary" id="simYawnBtn">
+                                <i class="fa-solid fa-face-tired"></i> Simulate Yawn (5s)
+                            </button>
+                        </div>
+
+                        <!-- Live JSON Payload Output -->
+                        <pre class="json-preview" id="jsonPayloadPreview">{"driver_id":"Driver","eye_state":"Open","mouth_state":"Closed","head_pose":"Normal","yawning":false,"drowsiness_status":"Normal"}</pre>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bento Grid of Engineering & Academic Projects -->
+            <div class="bento-grid">
+                <div class="bento-card">
+                    <div class="bento-icon blue"><i class="fa-solid fa-tower-broadcast"></i></div>
+                    <span class="bento-kicker">Broadcast & Network Operations</span>
+                    <h4>Multi-Platform Live Streaming Pipeline (Detikcom)</h4>
+                    <p>
+                        Configured encoder workflows, audiovisual routing, and network health monitoring for daily national broadcasts (<em>Detik Pagi</em>, <em>Detik Sore</em>, and live events) using <strong>vMix, Wirecast, OBS, ATEM switchers, and AnyDesk</strong>.
+                    </p>
+                    <div class="tech-pills">
+                        <span>vMix</span><span>OBS & Wirecast</span><span>ATEM Switchers</span><span>AnyDesk</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-icon amber"><i class="fa-solid fa-building-shield"></i></div>
+                    <span class="bento-kicker">IIoT & Smart Building</span>
+                    <h4>Building Automation & Energy Telemetry</h4>
+                    <p>
+                        Integrated IIoT sensors, Building Automation Systems (BAS), CCTV security, and low-voltage panels at <strong>Kementerian Ketenagakerjaan RI (BPVP Sidoarjo)</strong>, alongside digitizing <strong>149,821.2 kWh</strong> across 6 SDPs at <strong>PT Kerta Rajasa Raya</strong>.
+                    </p>
+                    <div class="tech-pills">
+                        <span>IIoT & BAS</span><span>SDP Metering</span><span>Proteus & FluidSIM</span><span>ISO 45001</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-top-row">
+                        <div class="bento-icon emerald"><i class="fa-solid fa-robot"></i></div>
+                        <button type="button" class="code-preview-btn emerald-btn" id="openLineFollowerModal">
+                            <i class="fa-solid fa-photo-film"></i> Photo &amp; Video Preview
+                        </button>
+                    </div>
+                    <span class="bento-kicker">Autonomous Robotics &amp; Analog/PID Control • Telkom University (2023)</span>
+                    <h4>Line Follower Digital PID + Bluetooth &amp; Analog Comparator</h4>
+                    <p>
+                        Built two line-following robots: a <strong>Digital PID Line Follower</strong> (8-channel ADC auto-calibration, <code>Kp/Kd/Ki</code> &amp; speed tuning via Serial/Bluetooth, H-bridge PWM) and an <strong>Analog Line Follower</strong> (photodiodes, LM324 comparator + 50kΩ VR, dual TIP41A/TIP41C motor drivers) tested on white-and-black tracks.
+                    </p>
+                    <div class="tech-pills">
+                        <span>C++ / Arduino PID</span><span>8-Ch ADC Calibration</span><span>LM324 Comparator</span><span>TIP41A/C H-Bridge</span><span>Bluetooth Tuning</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-icon emerald"><i class="fa-solid fa-solar-panel"></i></div>
+                    <span class="bento-kicker">Renewable IoT</span>
+                    <h4>Solar Hydroponics</h4>
+                    <p>
+                        Built an off grid solar powered IoT hydroponic pH &amp; nutrient monitor synced to Google Firebase.
+                    </p>
+                    <div class="tech-pills">
+                        <span>Firebase IoT</span><span>Solar Power</span><span>Sensor Telemetry</span><span>Embedded Control</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-top-row">
+                        <div class="bento-icon violet"><i class="fa-solid fa-book-bookmark"></i></div>
+                        <button type="button" class="code-preview-btn" id="openSibukuModal">
+                            <i class="fa-solid fa-code"></i> Code &amp; Output Demo
+                        </button>
+                    </div>
+                    <span class="bento-kicker">Iterative Academic Software • Telkom University (2022–2023)</span>
+                    <h4>SIBUKU — Modular Digital Library Lending CLI System</h4>
+                    <p>
+                        Iteratively built and refactored across two programming semesters: upgraded from a monolithic CLI into modular <code>void</code> procedures with <strong>Bubble Sort</strong> book-code ordering, real-time system timestamps (<code>&lt;ctime&gt;</code> / <code>strftime</code>), <strong>H+7 due-date policy</strong>, and automated <strong>Rp 50.000/day</strong> late fine calculation.
+                    </p>
+                    <div class="tech-pills">
+                        <span>C++ Modular</span><span>Bubble Sort</span><span>&lt;ctime&gt; Timestamp</span><span>Struct &amp; Records</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-top-row">
+                        <div class="bento-icon rose"><i class="fa-solid fa-palette"></i></div>
+                        <button type="button" class="code-preview-btn rose-btn" id="openColorModal">
+                            <i class="fa-brands fa-python"></i> Code &amp; Detection Result
+                        </button>
+                    </div>
+                    <span class="bento-kicker">Digital Systems • Telkom University (2023)</span>
+                    <h4>Real-Time HSV Color Detection</h4>
+                    <p>
+                        Built a live webcam object-color detector in Python using <strong>OpenCV &amp; NumPy</strong>: converts BGR frames to <strong>HSV</strong>, masks 6 color ranges (<em>Red, Yellow, Green, Blue, Black, White</em>), extracts external contours with area filtering (<code>&gt; 100 px</code>), and overlays labels.
+                    </p>
+                    <div class="tech-pills">
+                        <span>Python 3.11</span><span>OpenCV (cv2)</span><span>NumPy</span><span>BGR-to-HSV</span><span>Contour Filtering</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-top-row">
+                        <div class="bento-icon amber"><i class="fa-solid fa-database"></i></div>
+                        <button type="button" class="code-preview-btn amber-btn" id="openNeiraModal">
+                            <i class="fa-solid fa-table"></i> SQL Queries &amp; Schema
+                        </button>
+                    </div>
+                    <span class="bento-kicker">Database Systems (MariaDB) • Telkom University (2022/2023)</span>
+                    <h4>Sistem Pengelolaan Kamar Kost Neira</h4>
+                    <p>
+                        Designed and built relational tables in MariaDB (<code>pengurus_kost</code>, <code>kamar_kost</code>, <code>penyewa_kost</code>, <code>gedung</code>) with primary keys, <code>ALTER TABLE</code> foreign key constraints, and <code>DESC</code> table definitions.
+                    </p>
+                    <div class="tech-pills">
+                        <span>MariaDB 10.4</span><span>DDL &amp; Foreign Keys</span><span>ALTER TABLE</span><span>Relational Schema</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-top-row">
+                        <div class="bento-icon cyan"><i class="fa-solid fa-bolt"></i></div>
+                        <button type="button" class="code-preview-btn cyan-btn" id="openFlipflopModal">
+                            <i class="fa-solid fa-microchip"></i> Circuit &amp; BOM Specs
+                        </button>
+                    </div>
+                    <span class="bento-kicker">Basic Electronics &amp; Electric Circuits • Telkom University (2022/2023)</span>
+                    <h4>Bistable / Astable LED Flip-Flop PCB Circuit</h4>
+                    <p>
+                        Designed, simulated in <strong>Falstad</strong>, and soldered on a custom PCB using <strong>BC 547 transistors</strong>, <strong>100 µF capacitors</strong> (governing oscillation speed), <strong>470 Ω &amp; 10 kΩ resistors</strong>, dual red/blue LEDs, and a 9V battery power switch.
+                    </p>
+                    <div class="tech-pills">
+                        <span>BC 547 Transistor</span><span>100 µF Capacitor</span><span>Falstad Simulation</span><span>PCB Soldering</span><span>9V Power Circuit</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: INTERACTIVE CAREER EXPLORER (ORDERED LATEST FIRST) -->
         <section id="experience" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Work Experience</h2>
-            <div class="grid-layout">
-                
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">PT Trans Digital Media (Detikcom)</h3>
-                            <div class="card-subtitle">IT Streaming Support</div>
-                        </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> November 2025 - May 2026</span>
-                    </div>
-                    <div class="card-body">
-                        <p>South Jakarta</p>
-                        <ul>
-                            <li>As a dedicated Streaming Operations, I successfully managed the technical infrastructure for high-traffic broadcasts such as Detik Pagi, Detik Sore, and Detik Event, consistently achieving a 99.9% uptime for audiovisual and network stability.</li>
-                            <li>My expertise includes leveraging production grade software specifically vMix, Wirecast, and OBS to execute seamless multi camera switching and program transitions.</li>
-                            <li>I am adept at real-time troubleshooting, swiftly resolving latency and hardware connectivity challenges across major platforms, including YouTube, TikTok, Instagram, and the Detikcom website.</li>
-                            <li>Furthermore, I ensure operational continuity and high-quality viewer experiences through proactive system monitoring and effective remote management support.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">PT Kerta Rajasa Raya</h3>
-                            <div class="card-subtitle">Electrical Technician</div>
-                        </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> October 2025 - November 2025</span>
-                    </div>
-                    <div class="card-body">
-                        <p>Sidoarjo</p>
-                        <ul>
-                            <li>I have extensive experience in System Monitoring, with responsibility for overseeing and recording the daily performance of 6 Sub-Distribution Panels (SDPs) to ensure the consistent validity of energy consumption data.</li>
-                            <li>I successfully led an initiative to digitize manual logs into structured data, achieving 100% monitoring accuracy, which enables more precise, data-driven analysis of daily consumption patterns.</li>
-                            <li>My focus on operational efficiency includes strict monitoring of critical components such as KWh meters and inverters, where I provide valid data to support more efficient power usage optimization in production areas, ensuring that the energy infrastructure remains reliable and optimized.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Embedded and Network System Laboratory</h3>
-                            <div class="card-subtitle">Computer Vision Specialist</div>
-                        </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> September 2024 - June 2025</span>
-                    </div>
-                    <div class="card-body">
-                        <p>Bandung</p>
-                        <ul>
-                            <li>With deep expertise in AI development, I successfully designed a real-time drowsiness detection system prototype based on YOLOv8 and Dlib, achieving an accuracy rate of 91% and mAP of 91.5%.</li>
-                            <li>This system implements precise multimedia feature analysis, integrating EAR (Eye Aspect Ratio), MAR (Mouth Aspect Ratio), and head tilt pattern analysis to accurately detect signs of fatigue.</li>
-                            <li>With a focus on performance optimization, I achieved a processing speed of 25 FPS with very low inference latency 4 ms per frame and integrated the results of this visual analysis into an API-based monitoring dashboard for efficient and responsive data monitoring.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Telkom University</h3>
-                            <div class="card-subtitle">Teaching Assistant & Coordinator</div>
-                        </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> February 2024 - June 2025</span>
-                    </div>
-                    <div class="card-body">
-                        <p>Bandung</p>
-                        <ul>
-                            <li>As a dedicated lab assistant, I successfully led a team in proactively managing the IT infrastructure, a leadership role that resulted in the resolution of 95% of network-related technical issues for over 100 students.</li>
-                            <li>In addition to my managerial responsibilities, I was also fully responsible for the lab’s operational support, ranging from hardware configuration to the installation of critical software such as operating systems and IDEs.</li>
-                        </ul>
-                    </div>
-                </div>
-
+            <div class="section-head">
+                <span class="eyebrow">03 / Interactive Career Explorer</span>
+                <h2>Work & Laboratory Experience</h2>
+                <p class="section-sub">Select any organization on the left (ordered from most recent) to inspect responsibilities, operational scale, and tools used.</p>
             </div>
-        </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-code"></i> Featured Projects</h2>
-            <div class="grid-layout">
-
-                <div class="card project-card">
-                    <div class="card-header">
-                        <h3 class="card-title">Driver Behavior Detection System</h3>
-                        <div class="card-subtitle">Computer Vision & AI</div>
-                    </div>
-                    <div class="card-body">
-                        Designed and implemented a real-time driver drowsiness detection prototype using YOLOv8, Dlib, and OpenCV in Python. The system monitors facial landmarks such as eye closure and yawning and when signs of drowsiness are detected, it sends data to a server and triggers an alert notification to enhance driving safety.
-                    </div>
-                    <div class="tag-cloud">
-                        <span class="tag">Python</span>
-                        <span class="tag">YOLOv8</span>
-                        <span class="tag">OpenCV</span>
-                        <span class="tag">Dlib</span>
-                    </div>
+            <div class="career-explorer">
+                <!-- Left Tabs (Latest to Earliest) -->
+                <div class="career-tabs" role="tablist">
+                    <button type="button" class="career-tab active" data-target="exp-staffinc">
+                        <span class="tab-period">Oct 2026 – Present</span>
+                        <strong>Staffinc Group</strong>
+                        <small>Recruiter Affiliate (Remote)</small>
+                    </button>
+                    <button type="button" class="career-tab" data-target="exp-bps">
+                        <span class="tab-period">Jun 2026 – Jul 2026</span>
+                        <strong>Badan Pusat Statistik (BPS)</strong>
+                        <small>Field Data Collector (Sensus Ekonomi 2026)</small>
+                    </button>
+                    <button type="button" class="career-tab" data-target="exp-detik">
+                        <span class="tab-period">Nov 2025 – May 2026</span>
+                        <strong>PT Trans Digital Media (Detikcom)</strong>
+                        <small>IT Streaming Support</small>
+                    </button>
+                    <button type="button" class="career-tab" data-target="exp-kerta">
+                        <span class="tab-period">Oct 2025 – Nov 2025</span>
+                        <strong>PT Kerta Rajasa Raya</strong>
+                        <small>Electrical Technician</small>
+                    </button>
+                    <button type="button" class="career-tab" data-target="exp-kemnaker">
+                        <span class="tab-period">Sep 2025 – Oct 2025</span>
+                        <strong>Kementerian Ketenagakerjaan RI</strong>
+                        <small>Smart Building Integration Systems</small>
+                    </button>
+                    <button type="button" class="career-tab" data-target="exp-ens">
+                        <span class="tab-period">Sep 2024 – Jul 2025</span>
+                        <strong>Embedded & Network System Lab</strong>
+                        <small>Computer Vision Specialist & ROSI Lead</small>
+                    </button>
+                    <button type="button" class="career-tab" data-target="exp-telkom">
+                        <span class="tab-period">Mar 2024 – Aug 2025 (1 yr 6 mos)</span>
+                        <strong>Telkom University</strong>
+                        <small>Practicum Coordinator & 6-Course Mentor</small>
+                    </button>
                 </div>
 
-                <div class="card project-card">
-                    <div class="card-header">
-                        <h3 class="card-title">Line Following Robot</h3>
-                        <div class="card-subtitle">Robotics & Control System</div>
-                    </div>
-                    <div class="card-body">
-                        Developing a line following robot using an Arduino Nano and an infrared sensor array controlled by a PID algorithm, and equipped with a MIT App Inventor mobile interface for real-time Bluetooth based sensor calibration and parameter adjustment.
-                    </div>
-                    <div class="tag-cloud">
-                        <span class="tag">Arduino Nano</span>
-                        <span class="tag">PID Algorithm</span>
-                        <span class="tag">Bluetooth</span>
-                        <span class="tag">MIT App Inventor</span>
-                    </div>
-                </div>
-
-                <div class="card project-card">
-                    <div class="card-header">
-                        <h3 class="card-title">Solar Panel-Based Hydroponic System</h3>
-                        <div class="card-subtitle">IoT & Smart Energy</div>
-                    </div>
-                    <div class="card-body">
-                        Developed a Firebase based IoT monitoring system for real-time pH and nutrient tracking, ensuring seamless data synchronization between sensors and the dashboard.
-                    </div>
-                    <div class="tag-cloud">
-                        <span class="tag">IoT</span>
-                        <span class="tag">Firebase</span>
-                        <span class="tag">Sensors</span>
-                        <span class="tag">Dashboard</span>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Organization Section -->
-        <section id="organization" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-users"></i> Organizational Experience</h2>
-            <div class="grid-layout">
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Generasi Baru Indonesia (GenBI) Telkom University</h3>
-                            <div class="card-subtitle">Internal Department Staff</div>
+                <!-- Right Detail Panels -->
+                <div class="career-panels">
+                    <!-- Panel 1: Staffinc (Latest) -->
+                    <div class="career-panel active" id="exp-staffinc">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Freelance • Remote</span>
+                                <h3>Recruiter Affiliate</h3>
+                                <p class="panel-company">Staffinc Group • Oct 2026 – Present</p>
+                            </div>
                         </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> September 2024 - August 2025</span>
-                    </div>
-                    <div class="card-body">
-                        Coordinated internal events and community outreach programs aimed at enhancing team unity and promoting campus social engagement.
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Student Affairs Ambassador</h3>
-                            <div class="card-subtitle">Student Affairs Buddy Faculty of Applied Sciences</div>
+                        <ul class="panel-list">
+                            <li>Sourced, screened, and connected qualified candidates with open operational and technical positions across partner companies.</li>
+                            <li>Managed digital candidate outreach and pipeline tracking to support hiring targets.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span>Talent Sourcing</span><span>Candidate Screening</span><span>Remote Collaboration</span>
                         </div>
-                        <span class="card-date"><i class="fa-regular fa-calendar"></i> March 2024 - March 2025</span>
                     </div>
-                    <div class="card-body">
-                        Supported student affairs initiatives at the Faculty of Applied Sciences.
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-list-check"></i> Skills</h2>
-            <div class="grid-layout">
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Technical & Software Skills</h3>
+                    <!-- Panel 2: BPS -->
+                    <div class="career-panel" id="exp-bps">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Contract • Jombang, East Java</span>
+                                <h3>Field Data Collector — Sensus Ekonomi 2026</h3>
+                                <p class="panel-company">Badan Pusat Statistik (BPS) • Jun 2026 – Jul 2026</p>
+                            </div>
+                        </div>
+                        <ul class="panel-list">
+                            <li>Conducted structured field enumeration covering <strong>327 records</strong> of residents and business entities within the assigned work area in accordance with national statistical procedures.</li>
+                            <li>Recorded, cross-checked, and verified collected datasets to ensure high data accuracy, completeness, and consistency.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span>Field Data Collection</span><span>Data Validation & QA</span><span>Sensus Ekonomi 2026</span>
+                        </div>
                     </div>
-                    <div class="tag-cloud">
-                        <span class="tag">VirtualBox</span>
-                        <span class="tag">VMware</span>
-                        <span class="tag">vMix</span>
-                        <span class="tag">Wirecast</span>
-                        <span class="tag">OBS</span>
-                        <span class="tag">Microsoft Teams</span>
-                        <span class="tag">Discord</span>
-                        <span class="tag">Google Workspace</span>
-                        <span class="tag">Microsoft PowerPoint</span>
-                        <span class="tag">Microsoft Word</span>
-                        <span class="tag">PyTorch</span>
-                        <span class="tag">C++</span>
-                        <span class="tag">Linux</span>
-                        <span class="tag">System Monitoring</span>
-                        <span class="tag">NumPy</span>
-                        <span class="tag">Prototyping</span>
-                        <span class="tag">TensorFlow</span>
-                        <span class="tag">System Maintenance</span>
-                        <span class="tag">Image Processing</span>
-                        <span class="tag">Technical Support</span>
-                        <span class="tag">Computer Vision</span>
-                        <span class="tag">Machine Learning</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">IT Support</span>
-                        <span class="tag">Troubleshooting</span>
-                        <span class="tag">Remote Support</span>
-                    </div>
-                </div>
 
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Soft Skills</h3>
+                    <!-- Panel 3: detikcom -->
+                    <div class="career-panel" id="exp-detik">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Internship • South Jakarta, On-site</span>
+                                <h3>Information Technology Streaming Support</h3>
+                                <p class="panel-company">PT Trans Digital Media (Detikcom) • Nov 2025 – May 2026</p>
+                            </div>
+                        </div>
+                        <ul class="panel-list">
+                            <li>Prepared, configured, and tested streaming hardware and encoder pipelines prior to daily national live broadcasts (<em>Detik Pagi</em>, <em>Detik Sore</em>, and special live events).</li>
+                            <li>Monitored audiovisual signal integrity, bitrate performance, and network connectivity throughout multi-platform live transmissions.</li>
+                            <li>Executed rapid troubleshooting for stream latency, encoder sync, and hardware connectivity using remote support tools (<strong>AnyDesk</strong>).</li>
+                            <li>Operated live production environments using <strong>vMix, Wirecast, OBS Studio, and ATEM switchers</strong> in close coordination with production teams.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span>vMix</span><span>Wirecast</span><span>OBS Studio</span><span>ATEM Switchers</span><span>AnyDesk</span><span>Live Network Monitoring</span>
+                        </div>
                     </div>
-                    <div class="tag-cloud">
-                        <span class="tag">Leadership</span>
-                        <span class="tag">Detail-Oriented</span>
-                        <span class="tag">Initiative</span>
-                        <span class="tag">Stress Management</span>
-                        <span class="tag">Problem Solving</span>
-                        <span class="tag">Professionalism</span>
-                        <span class="tag">Teamwork</span>
-                        <span class="tag">Analytical Thinking</span>
-                        <span class="tag">Classroom Management</span>
-                        <span class="tag">Discipline</span>
-                        <span class="tag">Communication</span>
-                        <span class="tag">Time Management</span>
-                        <span class="tag">Public Speaking</span>
-                        <span class="tag">Adaptability</span>
+
+                    <!-- Panel 4: PT Kerta Rajasa Raya -->
+                    <div class="career-panel" id="exp-kerta">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Internship • Sidoarjo, East Java</span>
+                                <h3>Electrical Technician</h3>
+                                <p class="panel-company">PT Kerta Rajasa Raya • Oct 2025 – Nov 2025</p>
+                            </div>
+                        </div>
+                        <ul class="panel-list">
+                            <li>Monitored and recorded daily kWh meter readings across <strong>6 Sub-Distribution Panels (SDPs)</strong> in the Circular Loom production division.</li>
+                            <li>Inspected and recorded industrial power inverter operating parameters to support preventive electrical maintenance.</li>
+                            <li>Digitized manual inspection sheets into structured datasets, achieving <strong>100% accuracy in tracking 149,821.2 kWh</strong> of plant energy usage.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span>Sub-Distribution Panels (SDP)</span><span>Power Inverters</span><span>kWh Energy Auditing</span><span>Industrial Electrical Systems</span>
+                        </div>
+                    </div>
+
+                    <!-- Panel 5: Kemnaker -->
+                    <div class="career-panel" id="exp-kemnaker">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Internship • Sidoarjo (BPVP)</span>
+                                <h3>Smart Building Integration Systems</h3>
+                                <p class="panel-company">Kementerian Ketenagakerjaan Republik Indonesia • Sep 2025 – Oct 2025</p>
+                            </div>
+                        </div>
+                        <ul class="panel-list">
+                            <li>Installed and configured IoT-based smart building devices, smart sensors, energy management systems, and Building Automation System (BAS) interfaces.</li>
+                            <li>Executed workshop electrical voltage measurements, circuit installation assembly, and system simulations in compliance with OHS safety standards.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span>Industrial IoT (IIoT)</span><span>Building Automation (BAS)</span><span>Energy Management</span><span>Electrical Safety & Compliance</span>
+                        </div>
+                    </div>
+
+                    <!-- Panel 6: ENS Lab -->
+                    <div class="career-panel" id="exp-ens">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Apprenticeship • Bandung</span>
+                                <h3>Computer Vision Specialist & RoadSafe Intelligence (ROSI) Team Leader</h3>
+                                <p class="panel-company">Embedded and Network System Laboratory • Sep 2024 – Jul 2025</p>
+                            </div>
+                        </div>
+                        <ul class="panel-list">
+                            <li>Designed and trained a real-time driver drowsiness detection prototype using <strong>YOLOv8 and Dlib</strong>, reaching <strong>91% accuracy</strong> and <strong>91.5% mAP</strong>.</li>
+                            <li>Integrated Eye Aspect Ratio (EAR), Mouth Aspect Ratio (MAR), and head tilt angle analytics at <strong>25 FPS</strong> with <strong>4 ms inference latency</strong> per frame.</li>
+                            <li>Collaborated on presenting real-time visual detection telemetry to a REST API-based monitoring dashboard.</li>
+                            <li>Led the <strong>RoadSafe Intelligence (ROSI)</strong> team (Oct 2024 – Feb 2025) to 3rd Place at the Huawei ICT Competition National Final.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span>Python</span><span>YOLOv8</span><span>Dlib</span><span>OpenCV</span><span>PyTorch</span><span>REST API</span><span>Team Leadership</span>
+                        </div>
+                    </div>
+
+                    <!-- Panel 7: Telkom University -->
+                    <div class="career-panel" id="exp-telkom">
+                        <div class="panel-header">
+                            <div>
+                                <span class="panel-badge">Part-time • Bandung • 100+ Students / Batch</span>
+                                <h3>Practicum Assistant Coordinator & Lab Mentor (6 Subjects)</h3>
+                                <p class="panel-company">Telkom University • Mar 2024 – Aug 2025</p>
+                            </div>
+                        </div>
+                        <div class="lab-matrix">
+                            <div class="lab-box">
+                                <strong>Network Security Coordinator <small>(Mar – Aug 2025)</small></strong>
+                                <p>Coordinated assistants across <strong>4 classes</strong> covering Kali Linux, Nmap, SQL injection, on-path attacks, iptables, Certificate Authorities, site-to-site IPsec VPNs, IDS, honeypots, and malware forensics.</p>
+                            </div>
+                            <div class="lab-box">
+                                <strong>Database Practicum Assistant <small>(Mar – Aug 2025)</small></strong>
+                                <p>Supervised MySQL relational database design, SQL DDL/DML, normalization, aggregate functions, and troubleshooting library database case studies.</p>
+                            </div>
+                            <div class="lab-box">
+                                <strong>Algorithm & Programming <small>(Mar 2024 – Aug 2025)</small></strong>
+                                <p>Mentored C++ fundamentals (arrays, pointers, functions), searching & sorting algorithms (sequential, binary, insertion sort), and code debugging.</p>
+                            </div>
+                            <div class="lab-box">
+                                <strong>Computer Systems Assistant <small>(Oct 2024 – Mar 2025)</small></strong>
+                                <p>Guided hardware diagnostics (HWiNFO), OS security, IP configuration, network cabling, PC-to-PC connectivity, and XAMPP setup.</p>
+                            </div>
+                            <div class="lab-box">
+                                <strong>Computer Network System <small>(Mar – Aug 2024)</small></strong>
+                                <p>Supervised IPv4/IPv6 subnetting, TCP/UDP analysis via Wireshark, Cisco Packet Tracer & eNSP simulations, and switch-and-router security.</p>
+                            </div>
+                            <div class="lab-box">
+                                <strong>Digital Systems Assistant <small>(Mar – Aug 2024)</small></strong>
+                                <p>Guided students in designing and troubleshooting logic gates, combinational circuits, and sequential digital circuits.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Certifications Section -->
-        <section id="certifications" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-award"></i> Certifications</h2>
-            <div class="grid-layout">
+        <!-- SECTION 4: CORE COMPETENCY MATRIX -->
+        <section id="stack" class="section">
+            <div class="section-head">
+                <span class="eyebrow">04 / Technical Arsenal</span>
+                <h2>Skills, Tools & Infrastructure Stack</h2>
+            </div>
 
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Google IT Support</h3>
-                    </div>
-                    <div class="card-body">
-                        <p>This certificate is designed to prepare participants for various entry-level roles in the field of IT Support through a hands-on learning approach. In this program, I studied five main topics:</p>
-                        <ul>
-                            <li>Fundamentals of Technical Support, covering troubleshooting and user support</li>
-                            <li>The Ins and Outs of Computer Networks, covering network concepts and connectivity</li>
-                            <li>Operating Systems and You, covering the use and management of operating systems</li>
-                            <li>System Administration and IT Infrastructure Services, covering the management of IT systems and services</li>
-                            <li>IT Security: Defending Against Digital Crime, focusing on system and data protection</li>
-                        </ul>
-                        <p>Through this certification, I have developed competencies in technical problem-solving, customer service, networking, operating systems, system administration, and IT security. This achievement demonstrates my readiness to contribute in the field of information technology, particularly in IT Support roles that require both technical skills and strong communication abilities.</p>
+            <div class="stack-grid">
+                <div class="stack-card">
+                    <div class="stack-head"><i class="fa-solid fa-headset"></i> IT & Technical Support</div>
+                    <div class="tech-pills">
+                        <span>Hardware & OS Troubleshooting</span><span>Windows & Linux Admin</span><span>Kali Linux & HWiNFO</span><span>Remote Support (AnyDesk)</span><span>VMware & VirtualBox</span><span>XAMPP & System Maintenance</span>
                     </div>
                 </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Huawei Certifications</h3>
-                    </div>
-                    <div class="card-body">
-                        <ul>
-                            <li><strong>HCIA Security V4.0:</strong> Learned about network and system security concepts, such as protection against cyber threats, security management, and the implementation of security mechanisms in IT infrastructure.</li>
-                            <li><strong>HCIA-Datacom V1.0:</strong> Demonstrates mastery of computer networking fundamentals (data communication), including routing and switching concepts, as well as network infrastructure in modern communication systems.</li>
-                            <li><strong>Digital Power:</strong> Completed training on digital power technologies, including energy digitalization, smart infrastructure, and sustainable technology solutions.</li>
-                            <li><strong>HCIA-AI V3.0 Course:</strong> Completed foundational training in Artificial Intelligence, covering basic concepts of AI, machine learning, and Huawei AI ecosystem.</li>
-                            <li><strong>AI Basic Overview of AI</strong></li>
-                            <li><strong>Overview of IoT Technologies (CRA Training Program)</strong></li>
-                        </ul>
+                <div class="stack-card">
+                    <div class="stack-head"><i class="fa-solid fa-network-wired"></i> Networking & Cybersecurity</div>
+                    <div class="tech-pills">
+                        <span>Cisco CCNA & MikroTik</span><span>Huawei Datacom & Security</span><span>IPv4/IPv6 Subnetting</span><span>Wireshark & Nmap</span><span>IPsec VPN, iptables & IDS</span><span>Packet Tracer, eNSP & PNETLab</span>
                     </div>
                 </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Cisco Networking Academy</h3>
-                    </div>
-                    <div class="card-body">
-                        <ul>
-                            <li><strong>Introduction to Cybersecurity:</strong> Covered basic concepts, common threats/attacks, defense principles, personal security awareness, and cybersecurity careers.</li>
-                            <li><strong>Networking Basics:</strong> Covered basic networking concepts, devices, network types, OSI & TCP/IP models, basic network security, and IT career preparation.</li>
-                            <li><strong>CCNAv7: Introduction to Networks:</strong> Configuring switches/routers, Ethernet operation, IPv4/IPv6 addressing, upper-layer OSI protocols, and network troubleshooting.</li>
-                            <li><strong>CCNAv7: Enterprise Networking, Security, and Automation:</strong> OSPFv2, ACLs, NAT, WAN scalability, QoS, network automation, and virtualization.</li>
-                            <li><strong>CyberOps Associate:</strong> Analyzing cybersecurity threat events, Windows/Linux features for security, cryptographic impacts, endpoint vulnerability analysis, and incident response.</li>
-                            <li><strong>Cisco Basics</strong></li>
-                        </ul>
+                <div class="stack-card">
+                    <div class="stack-head"><i class="fa-solid fa-tower-broadcast"></i> Broadcast, IIoT & Electrical</div>
+                    <div class="tech-pills">
+                        <span>vMix, Wirecast & OBS</span><span>ATEM Switchers</span><span>Smart Building (BAS) & IIoT</span><span>SDP, Inverters & kWh</span><span>ISO 45001:2018 OHS</span><span>Proteus & FluidSIM</span>
                     </div>
                 </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">ID-Networkers & Development</h3>
-                    </div>
-                    <div class="card-body">
-                        <ul>
-                            <li>Basic Mikrotik</li>
-                            <li>Basic Computer Networks</li>
-                            <li>Learn Linux from Zero+</li>
-                            <li>Basic Dart Programming</li>
-                            <li>Network Simulation with PNETlab</li>
-                            <li><strong>Belajar Dasar Pemrograman JavaScript (Dicoding):</strong> JavaScript fundamentals, data structures (Objects, Arrays, Maps, Sets), OOP, Functional Programming, Node.js, asynchronous handling, NPM, and automated testing.</li>
-                        </ul>
+                <div class="stack-card">
+                    <div class="stack-head"><i class="fa-solid fa-brain"></i> Computer Vision, AI & Code</div>
+                    <div class="tech-pills">
+                        <span>Python & C++</span><span>JavaScript & Dart</span><span>YOLOv8, Dlib & OpenCV</span><span>PyTorch, TensorFlow & NumPy</span><span>MySQL (DDL/DML) & Firebase</span><span>Microsoft Fabric & Azure AI</span>
                     </div>
                 </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Cloud & AI (Dicoding)</h3>
-                    </div>
-                    <div class="card-body">
-                        <ul>
-                            <li><strong>Belajar Penerapan Data Science dengan Microsoft Fabric:</strong> Data exploration/preprocessing, MLflow tracking, model deployment, and performance monitoring.</li>
-                            <li><strong>Cloud Practitioner Essentials (Belajar Dasar AWS Cloud):</strong> Cloud computing basics, key AWS services (EC2, S3, EBS, DynamoDB, VPC), security/compliance, CloudWatch, and AWS CAF migration strategies.</li>
-                            <li><strong>Membangun Aplikasi Gen AI dengan Microsoft Azure:</strong> Planning AI projects with Azure AI Foundry, LLM catalog deployment, RAG solutions, Prompt Flow, and Responsible AI principles.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <h3 class="card-title">Professional Competency Certifications</h3>
-                    </div>
-                    <div class="card-body">
-                        <ul>
-                            <li><strong>Public Speaking:</strong> Public Speaking, Master of Ceremonies (MC), Speech Writing, Spokesperson, Moderator, and Briefing Material Preparation.</li>
-                            <li><strong>Electrical Power Utilization Installation:</strong> Electrical & electronic measurements, OSH application, IoT-based embedded system programming, low-voltage installation, lightning protection systems, building security inspection (CCTV/alarms), and Building Automation Systems (BAS).</li>
-                        </ul>
-                    </div>
-                </div>
-
             </div>
         </section>
 
-        <!-- Awards Section -->
-        <section id="awards" class="section">
-            <h2 class="section-title"><i class="fa-solid fa-trophy"></i> Awards & Honors</h2>
-            <div class="grid-layout">
+        <!-- SECTION 5: INTERACTIVE CREDENTIAL VAULT (EDUCATION, 24+ CERTS & LEADERSHIP) -->
+        <section id="credentials" class="section">
+            <div class="section-head-flex">
+                <div>
+                    <span class="eyebrow">05 / Verified Qualifications</span>
+                    <h2>Education, Certifications & Leadership</h2>
+                </div>
+                <div class="filter-tabs" id="credFilters">
+                    <button type="button" class="filter-btn active" data-filter="all">All Credentials</button>
+                    <button type="button" class="filter-btn" data-filter="edu">Education & Honors</button>
+                    <button type="button" class="filter-btn" data-filter="net">Huawei, Cisco & Infra</button>
+                    <button type="button" class="filter-btn" data-filter="iso">ISO, BNSP & Cloud/AI</button>
+                    <button type="button" class="filter-btn" data-filter="org">Leadership</button>
+                </div>
+            </div>
 
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">3rd Place Innovation Track (National Level)</h3>
-                            <div class="card-subtitle">Huawei ICT Competition 2024–2025</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        I won 3rd Place in the Innovation Track at the Huawei ICT Competition 2024–2025 National Final, organized by Huawei through the Huawei ICT Academy. This award was given for the development of the Driver Fatigue Detection Monitoring System project, an AI-based solution designed to detect driver fatigue in real time to reduce the risk of traffic accidents. In this competition, projects were evaluated based on innovation, technological implementation, social impact, and potential for industrial application.
-                    </div>
+            <div class="cred-grid" id="credGrid">
+                <!-- Education & Honors -->
+                <div class="cred-card" data-category="edu">
+                    <span class="cred-tag edu">Academic • GPA 3.88/4.00 (Cum Laude)</span>
+                    <h4>Telkom University — Associate Degree (D3) in Computer Technology</h4>
+                    <p>Aug 2022 – Jul 2025 • Thesis: <em>Sistem Pendeteksi Kantuk Pengemudi</em> (Registered Patent <code>EC002026058674</code>). Includes Kampus Merdeka Student Exchange at <strong>Batam State Polytechnic</strong> (Instrumentation Engineering, PMM Batch 3).</p>
                 </div>
 
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Bank Indonesia Scholarship Awardee</h3>
-                            <div class="card-subtitle">Bank Indonesia & GenBI</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        A recipient of a scholarship from Bank Indonesia awarded to high-achieving students based on academic qualifications, leadership, and social responsibility. As a scholarship recipient, I participated in personal development programs including leadership and communication training. Active member of the Generasi Baru Indonesia (GenBI) community.
-                    </div>
+                <div class="cred-card" data-category="edu">
+                    <span class="cred-tag gold">National Awards & Scholarship</span>
+                    <h4>Huawei ICT 3rd Winner & Bank Indonesia Awardee</h4>
+                    <p>3rd Place Winner in Innovation Track at <strong>Huawei ICT Competition 2024–2025 National Final</strong> & <strong>Bank Indonesia Scholarship Awardee (2024)</strong>.</p>
                 </div>
 
-                <div class="card">
-                    <div class="card-header">
-                        <div>
-                            <h3 class="card-title">Student Exchange Program</h3>
-                            <div class="card-subtitle">Kampus Merdeka - Batam State Polytechnic</div>
-                        </div>
-                    </div>
-                    <div class="card-body">
-                        A program of the Ministry of Education, Culture, Research, and Technology under the Kampus Merdeka initiative. Participated at Batam State Polytechnic, gaining academic and cultural experiences through interdisciplinary courses and Nusantara module activities.
-                    </div>
+                <!-- Huawei & Cisco -->
+                <div class="cred-card" data-category="net">
+                    <span class="cred-tag net">Huawei ICT Academy</span>
+                    <h4>HCIA-Security (1000/1000), Datacom (905) & AI (790)</h4>
+                    <p>Verified certifications in <strong>HCIA-Security V4.0</strong> (Perfect Score), <strong>HCIA-Datacom V1.0</strong>, <strong>HCIA-AI V3.0</strong>, and <strong>Huawei Digital Power</strong>.</p>
                 </div>
 
+                <div class="cred-card" data-category="net">
+                    <span class="cred-tag net">Cisco Networking Academy & IDN.ID</span>
+                    <h4>CCNAv7, CyberOps Associate & Network Labs</h4>
+                    <p>Cisco CCNA Enterprise Networking, Security & Automation, Introduction to Networks, CyberOps Associate, plus ID-Networkers (PNETLab, MikroTik, Cisco, Linux dari Nol+, Dart).</p>
+                </div>
+
+                <!-- ISO, BNSP, Google, Cloud -->
+                <div class="cred-card" data-category="iso">
+                    <span class="cred-tag iso">BSN & BNSP Indonesia</span>
+                    <h4>SNI ISO 45001:2018, ISO 37001:2016 & BNSP</h4>
+                    <p>Certified in Occupational Health & Safety (ISO 45001), Anti-Bribery Management (ISO 37001), <strong>BNSP Electrical Power Utilization Installation</strong>, and <strong>BNSP Public Speaking</strong>.</p>
+                </div>
+
+                <div class="cred-card" data-category="iso">
+                    <span class="cred-tag iso">Google, Microsoft, AWS & ASEAN</span>
+                    <h4>Google IT Support, Azure Gen AI & Fabric</h4>
+                    <p>Google IT Support Professional Certificate, Microsoft Elevate & Dicoding (Gen AI with Azure, Data Science with Fabric, AWS Cloud Practitioner, JavaScript), ASEAN AI Career Readiness, GNIK 12+ Skills, & DTS Product Photography.</p>
+                </div>
+
+                <!-- Leadership -->
+                <div class="cred-card full-cred" data-category="org">
+                    <span class="cred-tag org">Organizational & Community Leadership (2018 – Present)</span>
+                    <h4>Campus Governance, Student Ambassador & Youth Networks</h4>
+                    <p>
+                        <strong>GenBI Telkom University</strong> (Staff Dept. Internal, 2024–2025) • <strong>Student Affairs Ambassador (Buddy)</strong> Faculty of Applied Sciences (2024–2025) • <strong>BEM KEMA Telkom University</strong> (Ministry of PORA, 2023–2024) • <strong>IMPALA Universitas Brawijaya</strong> • <strong>IKAMABA</strong> • <strong>Ikatan Mahasiswa Jombang UB</strong> • <strong>Agent Nusantara Youth Leadership</strong> • <strong>IPNU IPPNU</strong> • <strong>Indonesia Millennial Connect</strong> (Funding) • <strong>Forum Anak Jombang</strong>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: CONVERSATION & COLLABORATION INVITATION -->
+        <section id="lets-talk" class="section">
+            <div class="talk-box">
+                <div class="talk-header">
+                    <span class="eyebrow light">06 / Start a Conversation</span>
+                    <h2>Let's discuss how I can support your engineering or IT operations</h2>
+                    <p>Open for full-time opportunities, technical collaborations, and project discussions. Reach out via my contact channels below if you'd like to connect around these areas:</p>
+                </div>
+
+                <div class="talk-grid">
+                    <!-- Track 1 -->
+                    <div class="talk-card" role="button" tabindex="0" data-track="IT & Technical Support">
+                        <i class="fa-solid fa-headset"></i>
+                        <div>
+                            <strong>IT & Technical Support</strong>
+                            <span>Troubleshooting, Windows/Linux, broadcast & user support</span>
+                        </div>
+                    </div>
+
+                    <!-- Track 2 -->
+                    <div class="talk-card" role="button" tabindex="0" data-track="IT Infrastructure & Networking">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <div>
+                            <strong>IT Infrastructure & Networking</strong>
+                            <span>Cisco/Huawei routing, network security, IIoT & systems</span>
+                        </div>
+                    </div>
+
+                    <!-- Track 3 -->
+                    <div class="talk-card" role="button" tabindex="0" data-track="Computer Vision & AI">
+                        <i class="fa-solid fa-eye"></i>
+                        <div>
+                            <strong>Computer Vision & AI</strong>
+                            <span>Real-time YOLOv8/OpenCV inference & applied AI systems</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-<!-- Footer / Contact Section (3 Kolom Elegan ala Foto Ketiga) -->
-<footer id="contact" class="site-footer">
-    <div class="container footer-grid">
-        
-        <!-- Kolom 1: Nama & Ringkasan Profil -->
-        <div class="footer-col">
-            <h3 class="footer-name">Thiflah Sa'diyah Alma Sholihah</h3>
-            <p class="footer-desc">
-                IT Support | Electrical & System Engineer | Computer Vision Specialist & AI Enthusiast.
-            </p>
+    <!-- Balanced Centered Minimalist Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-center-wrap">
+            <h4 class="footer-heading">Direct Contact</h4>
+            <div class="footer-contact-pills">
+                <a href="mailto:difla78@gmail.com" class="contact-pill">
+                    <i class="fa-regular fa-envelope"></i> difla78@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/tiflaalma/" target="_blank" rel="noopener" class="contact-pill">
+                    <i class="fa-brands fa-linkedin"></i> linkedin.com/in/tiflaalma
+                </a>
+                <a href="https://github.com/tiflalm" target="_blank" rel="noopener" class="contact-pill">
+                    <i class="fa-brands fa-github"></i> github.com/tiflalm
+                </a>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer Navigation">
+                <a href="#about">About</a>
+                <span>•</span>
+                <a href="#impact">Selected Work</a>
+                <span>•</span>
+                <a href="#experience">Career Explorer</a>
+                <span>•</span>
+                <a href="#stack">Tech Stack</a>
+                <span>•</span>
+                <a href="#credentials">Credentials</a>
+            </nav>
         </div>
 
-        <!-- Kolom 2: Quick Contact -->
-        <div class="footer-col">
-            <h4 class="footer-heading">Quick Contact</h4>
-            <ul class="footer-list">
-                <li>
-                    <i class="fa-regular fa-envelope"></i> 
-                    <a href="mailto:difla78@gmail.com">difla78@gmail.com</a>
-                </li>
-                <li>
-                    <i class="fa-brands fa-linkedin"></i> 
-                    <a href="https://www.linkedin.com/in/tiflaalma/">Thiflah Sa'diyah Alma Sholihah</a>
-                </li>
-                <li>
-                    <i class="fa-solid fa-location-dot"></i> 
-                    <span>Jombang, Jawa Timur, Indonesia</span>
-                </li>
-            </ul>
+        <div class="container footer-bottom">
+            <span>© <span id="year">2026</span> Thiflah Sa'diyah Alma Sholihah. All rights reserved.</span>
         </div>
+    </footer>
 
-        <!-- Kolom 3: Key Highlights -->
-        <div class="footer-col">
-            <h4 class="footer-heading">Key Highlights</h4>
-            <ul class="footer-list">
-                <li>
-                    <i class="fa-solid fa-ribbon icon-gold"></i> 
-                    <span>3rd Winner Huawei ICT Competition 2024</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-ribbon icon-green"></i> 
-                    <span>Google IT Support Certificate</span>
-                </li>
-            </ul>
+    <!-- Pop-Up Channel Selector (Blur Backdrop) -->
+    <div class="modal-backdrop" id="talkModal" aria-hidden="true">
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button type="button" class="modal-close" id="closeTalkModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow light">Direct Contact Options</span>
+            <h3 id="modalTitle">IT & Technical Support</h3>
+            <p class="modal-sub">Select a channel below to connect directly with Thiflah:</p>
+
+            <div class="modal-channel-list">
+                <a href="mailto:difla78@gmail.com" id="modalEmailBtn" class="modal-channel-card">
+                    <div class="channel-icon email"><i class="fa-regular fa-envelope"></i></div>
+                    <div class="channel-info">
+                        <strong>Contact via Email</strong>
+                        <span>difla78@gmail.com</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square channel-ext"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/tiflaalma/" target="_blank" rel="noopener" id="modalLinkedinBtn" class="modal-channel-card">
+                    <div class="channel-icon linkedin"><i class="fa-brands fa-linkedin-in"></i></div>
+                    <div class="channel-info">
+                        <strong>Connect via LinkedIn</strong>
+                        <span>linkedin.com/in/tiflaalma</span>
+                    </div>
+                    <i class="fa-solid fa-arrow-up-right-from-square channel-ext"></i>
+                </a>
+            </div>
         </div>
-
     </div>
 
-    <!-- Baris Paling Bawah (Copyright Kiri & Tech Stack Kanan) -->
-    <div class="container footer-bottom">
-        <span class="copyright-text">© 2026 Thiflah Sa'diyah Alma Sholihah. All rights reserved.</span>
+    <!-- Pop-Up Line Follower Media Viewer (Photo & Video Only — No Code) -->
+    <div class="modal-backdrop" id="lineFollowerModal" aria-hidden="true">
+        <div class="modal-dialog code-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="lineFollowerModalTitle">
+            <button type="button" class="modal-close" id="closeLineFollowerModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow light">Telkom University • D3 Computer Technology</span>
+            <h3 id="lineFollowerModalTitle">Line Follower — Photo &amp; Video Documentation</h3>
+            <p class="modal-sub" id="lineFollowerTabDesc">Visual documentation of Digital Line Follower (PID + Bluetooth) and Analog Line Follower (LM324 Comparator).</p>
+
+            <div class="code-version-tabs">
+                <button type="button" class="code-ver-btn lf-tab-btn active" data-lf="digital">Digital Line Follower (PID + Bluetooth)</button>
+                <button type="button" class="code-ver-btn lf-tab-btn" data-lf="analog">Analog Line Follower</button>
+            </div>
+
+            <div id="lfDigitalView">
+                <div class="spec-modal-grid">
+                    <div class="spec-box">
+                        <strong>Photo Documentation</strong>
+                        <img src="line-follower-digital.jpg" alt="Line Follower Digital PID + Bluetooth" style="width:100%;max-height:260px;object-fit:cover;border-radius:8px;margin-top:8px;">
+                    </div>
+                    <div class="spec-box">
+                        <strong>Video Documentation</strong>
+                        <video controls preload="metadata" style="width:100%;max-height:260px;border-radius:8px;margin-top:8px;background:#090d16;">
+                            <source src="line-follower-digital.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div id="lfAnalogView" style="display:none;">
+                <div class="spec-modal-grid">
+                    <div class="spec-box">
+                        <strong>Photo Documentation</strong>
+                        <img src="line-follower-analog.jpg" alt="Line Follower Analog Comparator" style="width:100%;max-height:260px;object-fit:cover;border-radius:8px;margin-top:8px;">
+                    </div>
+                    <div class="spec-box">
+                        <strong>Video Documentation</strong>
+                        <video controls preload="metadata" style="width:100%;max-height:260px;border-radius:8px;margin-top:8px;background:#090d16;">
+                            <source src="line-follower-analog.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-</footer>
-    <script src="script.js"></script>
+
+    <!-- Pop-Up C++ Source Code & Output Viewer for SIBUKU (v2.0 Modular, v1.0 Base & Output Demo) -->
+    <div class="modal-backdrop" id="sibukuModal" aria-hidden="true">
+        <div class="modal-dialog code-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="sibukuModalTitle">
+            <button type="button" class="modal-close" id="closeSibukuModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow light">Telkom University • D3 Computer Technology</span>
+            <h3 id="sibukuModalTitle">SIBUKU — C++ Source &amp; Execution Output</h3>
+            <p class="modal-sub" id="sibukuVersionDesc">v2.0 (Advanced Semester): Modular procedures, Bubble Sort ascending book codes, &lt;ctime&gt; system timestamps &amp; H+7 return policy.</p>
+
+            <div class="code-version-tabs">
+                <button type="button" class="code-ver-btn sib-ver-btn active" data-ver="v2">v2.0 — Modular + Bubble Sort + &lt;ctime&gt;</button>
+                <button type="button" class="code-ver-btn sib-ver-btn" data-ver="v1">v1.0 — Base CLI Prototype</button>
+                <button type="button" class="code-ver-btn sib-ver-btn" data-ver="output">Sample CLI Output &amp; Fine Calc</button>
+            </div>
+
+            <pre class="code-modal-pre"><code id="sibukuCodeBlock"></code></pre>
+        </div>
+    </div>
+
+    <!-- Pop-Up Python Source Code & Detection Result Viewer for Real-Time HSV Color Detection -->
+    <div class="modal-backdrop" id="colorModal" aria-hidden="true">
+        <div class="modal-dialog code-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="colorModalTitle">
+            <button type="button" class="modal-close" id="closeColorModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow light">Sistem Digital • Assessment CLO 3 (2023)</span>
+            <h3 id="colorModalTitle">CLO3_TypeA.py — Real-Time HSV Color Detection</h3>
+            <p class="modal-sub" id="colorTabDesc">Converts camera feed from BGR to HSV, applies color range masks, filters contours &gt; 100 px, and draws bounding contours + labels until <code>q</code> is pressed.</p>
+
+            <div class="code-version-tabs">
+                <button type="button" class="code-ver-btn clr-tab-btn active" data-clr="code">Python Source Code</button>
+                <button type="button" class="code-ver-btn clr-tab-btn" data-clr="output">Simulated Detection Result</button>
+            </div>
+
+            <div id="colorCodeView">
+                <pre class="code-modal-pre"><code id="colorCodeBlock"></code></pre>
+            </div>
+
+            <div id="colorOutputView" style="display:none;">
+                <div class="ear-demo-box" style="margin-bottom:14px;">
+                    <div class="ear-header-row">
+                        <span class="ear-kicker"><i class="fa-solid fa-camera"></i> Window: "Color Detection" (OpenCV cv2.imshow Preview)</span>
+                        <span class="ear-status normal" id="colorResultBadge">AREA &gt; 100 PX • ACTIVE</span>
+                    </div>
+                    <p style="margin-bottom:10px;">Select a color mask range to preview how <code>detect_color()</code> highlights objects with contour area above 100 pixels:</p>
+
+                    <div class="code-version-tabs" style="margin-bottom:12px;" id="colorSampleSelector">
+                        <button type="button" class="code-ver-btn clr-sample-btn active" data-color="Red">Red [0–10]</button>
+                        <button type="button" class="code-ver-btn clr-sample-btn" data-color="Yellow">Yellow [20–30]</button>
+                        <button type="button" class="code-ver-btn clr-sample-btn" data-color="Green">Green [50–70]</button>
+                        <button type="button" class="code-ver-btn clr-sample-btn" data-color="Blue">Blue [90–120]</button>
+                        <button type="button" class="code-ver-btn clr-sample-btn" data-color="Black">Black [V&le;30]</button>
+                        <button type="button" class="code-ver-btn clr-sample-btn" data-color="White">White [S&le;30, V&ge;200]</button>
+                    </div>
+
+                    <svg viewBox="0 0 420 175" style="width:100%;height:auto;border-radius:10px;border:1px solid #1e293b;background:#090d16;display:block;" aria-label="Simulated Color Detection Frame">
+                        <rect x="0" y="0" width="420" height="24" fill="#111827"/>
+                        <circle cx="14" cy="12" r="4" fill="#ef4444"/>
+                        <circle cx="27" cy="12" r="4" fill="#f59e0b"/>
+                        <circle cx="40" cy="12" r="4" fill="#22c55e"/>
+                        <text x="56" y="16" fill="#94a3b8" font-size="10" font-family="JetBrains Mono, monospace">Color Detection — cv2.imshow("Color Detection", frame)</text>
+
+                        <circle cx="95" cy="96" r="28" fill="#ef4444" opacity="0.9"/>
+                        <circle cx="95" cy="96" r="32" fill="none" stroke="#00ff00" stroke-width="2" id="contourRed"/>
+                        <text x="78" y="58" fill="#00ff00" font-size="11" font-weight="bold" font-family="JetBrains Mono, monospace">Red</text>
+
+                        <rect x="172" y="72" width="54" height="48" rx="6" fill="#22c55e" opacity="0.9"/>
+                        <rect x="169" y="69" width="60" height="54" rx="7" fill="none" stroke="#00ff00" stroke-width="2" id="contourGreen"/>
+                        <text x="180" y="62" fill="#00ff00" font-size="11" font-weight="bold" font-family="JetBrains Mono, monospace">Green</text>
+
+                        <polygon points="295,68 332,120 258,120" fill="#3b82f6" opacity="0.9"/>
+                        <polygon points="295,63 337,123 253,123" fill="none" stroke="#00ff00" stroke-width="2" id="contourBlue"/>
+                        <text x="278" y="56" fill="#00ff00" font-size="11" font-weight="bold" font-family="JetBrains Mono, monospace">Blue</text>
+
+                        <circle cx="378" cy="96" r="4" fill="#facc15"/>
+                        <text x="355" y="116" fill="#64748b" font-size="8" font-family="JetBrains Mono, monospace">area&lt;100 (skip)</text>
+
+                        <rect x="0" y="148" width="420" height="27" fill="#111827"/>
+                        <text x="12" y="165" fill="#7dd3fc" font-size="10" font-family="JetBrains Mono, monospace" id="colorDetectionSummary">Active Target: Red | Mask HSV [0..10, 100..255, 100..255] | Contour area &gt; 100 px | Press 'q' to exit</text>
+                    </svg>
+                </div>
+
+                <div class="spec-modal-grid">
+                    <div class="spec-box">
+                        <strong>HSV Threshold Ranges Used</strong>
+                        <p><code>Red</code> [0–10], <code>Yellow</code> [20–30], <code>Green</code> [50–70], <code>Blue</code> [90–120], <code>Black</code> [H 0–180, S 0–255, V 0–30], and <code>White</code> [H 0–180, S 0–30, V 200–255].</p>
+                    </div>
+                    <div class="spec-box">
+                        <strong>Contour &amp; Noise Filtering</strong>
+                        <p>Uses <code>cv2.findContours(..., cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)</code> and ignores noise smaller than <code>area &gt; 100</code> pixels before drawing green contours &amp; labels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pop-Up Schema & SQL Query Viewer for Sistem Pengelolaan Kamar Kost Neira -->
+    <div class="modal-backdrop" id="neiraModal" aria-hidden="true">
+        <div class="modal-dialog code-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="neiraModalTitle">
+            <button type="button" class="modal-close" id="closeNeiraModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow light">Basis Data • MariaDB 10.4.27 (Tubes)</span>
+            <h3 id="neiraModalTitle">Sistem Pengelolaan Kamar Kost Neira</h3>
+            <p class="modal-sub" id="neiraTabDesc">DDL schema (CREATE DATABASE, CREATE TABLE, ALTER TABLE &amp; FOREIGN KEY) for database Tubes.</p>
+
+            <div class="code-version-tabs">
+                <button type="button" class="code-ver-btn neira-tab-btn active" data-neira="ddl">DDL &amp; Foreign Keys</button>
+                <button type="button" class="code-ver-btn neira-tab-btn" data-neira="desc">DESC &amp; Insert/FK Notes</button>
+            </div>
+
+            <pre class="code-modal-pre"><code id="neiraCodeBlock"></code></pre>
+        </div>
+    </div>
+
+    <!-- Pop-Up Specs Viewer for LED Flip-Flop PCB Circuit -->
+    <div class="modal-backdrop" id="flipflopModal" aria-hidden="true">
+        <div class="modal-dialog code-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="flipflopModalTitle">
+            <button type="button" class="modal-close" id="closeFlipflopModal" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="eyebrow light">Elektronika Dasar &amp; Rangkaian Elektrik • 2022/2023</span>
+            <h3 id="flipflopModalTitle">Rangkaian Sederhana Lampu Flip-Flop</h3>
+            <p class="modal-sub">Telkom University (D3 Computer Technology) • Falstad Simulation &amp; PCB Assembly</p>
+
+            <div class="spec-modal-grid">
+                <div class="spec-box">
+                    <strong>Active &amp; Timing Components</strong>
+                    <p>2× BC 547 transistors, 2× 100 µF capacitors (smaller capacitance increases flip-flop speed), 2× 470 Ω resistors, 2× 10 kΩ resistors, 1× red LED, 1× blue LED, 9V battery + battery clip + switch.</p>
+                </div>
+                <div class="spec-box">
+                    <strong>Assembly &amp; Verification</strong>
+                    <p>Verified schematic logic in Falstad before PCB layout, component pin inspection, careful soldering to prevent solder bridges, and dual-LED alternating toggle testing.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clean, Self-Contained Interactive Engine -->
+    <script>
+        (function () {
+            const yearEl = document.getElementById('year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // 1. Recruiter Role Lens Data
+            const lensData = {
+                all: {
+                    headline: "IT Support | Technical Support | IT Infrastructure & Networking | Computer Vision & AI",
+                    pitch: "Computer Technology graduate experienced in <strong>IT streaming support (Detikcom)</strong>, electrical & smart building systems, and <strong>real-time Computer Vision AI</strong>."
+                },
+                support: {
+                    headline: "IT Support & Technical Support — Live Broadcast, Lab & End-User Operations",
+                    pitch: "Google IT Support Certified graduate with internship experience troubleshooting live streams at <strong>Detikcom</strong> (vMix, OBS, Wirecast, ATEM, AnyDesk) and 1.5 years as a lab assistant supporting <strong>100+ students per batch</strong> across 6 computing courses."
+                },
+                infra: {
+                    headline: "IT Infrastructure, Network Security & Smart Building Integration",
+                    pitch: "<strong>Huawei HCIA-Security (1000/1000)</strong>, <strong>HCIA-Datacom (905/1000)</strong>, and <strong>Cisco CCNAv7</strong> certified graduate with practical lab and internship experience in IPsec VPNs, Wireshark, Smart Building BAS (Kemnaker RI), and SDP electrical monitoring."
+                },
+                ai: {
+                    headline: "Computer Vision & Applied AI — Registered Patent Holder (SIPEKA)",
+                    pitch: "Co-inventor of <strong>SIPEKA (Patent EC002026058674)</strong> and <strong>3rd Place Winner at Huawei ICT Competition</strong>. Built a real-time driver drowsiness detection prototype using YOLOv8, Dlib, and OpenCV achieving <strong>91% accuracy at 25 FPS (4 ms/frame)</strong>."
+                }
+            };
+
+            // 2. SIBUKU Code Versions & Sample Output
+            const sibukuCodes = {
+                v2: `#include <iostream>
+#include <ctime>
+using namespace std;
+
+struct peminjaman {
+    string nama;
+    string nim;
+    string fkl;
+};
+peminjaman mjn;
+
+struct kode {
+    int p;
+};
+kode buku;
+
+// Mengurutkan kode buku secara ascending
+void bubble_sort(int arr[], int n) {
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = 0; j < n - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                swap(arr[j], arr[j + 1]);
+            }
+        }
+    }
+}
+
+void daftar_buku(int pnjm) {
+    int arr[pnjm];
+    for (int p = 0; p < pnjm; p++) {
+        cout << " Masukkan Kode Buku Pilihan Ke - " << p + 1 << " : ";
+        cin >> arr[p];
+        cout << endl;
+    }
+    bubble_sort(arr, pnjm);
+    cout << "Buku yang dipinjam: ";
+    for (int i = 0; i < pnjm; i++) {
+        cout << arr[i] << " ";
+    }
+    cout << endl;
+}
+
+void pengembalian_buku() {
+    int tlt;
+    string tgl, tglKm, tglSk;
+    cout << " Masukkan Tanggal Peminjaman : "; cin.ignore(); getline(cin, tgl);
+    cout << " Masukkan Tanggal Pengembalian : "; getline(cin, tglKm);
+    cout << " Masukkan Tanggal Sekarang : "; getline(cin, tglSk);
+    cout << endl;
+
+    if (tglKm == tglSk) {
+        cout << " Terima Kasih Telah Mengembalikan Buku Tepat Waktu " << endl;
+    } else if (tglKm >= tglSk) {
+        cout << " Terima Kasih Telah Mengembalikan Buku Lebih Cepat " << endl;
+    } else {
+        cout << " ANDA TERLAMBAT MENGEMBALIKAN BUKU, DENDA Rp 50.000 / HARI\\n";
+        cout << " Berapa hari anda terlambat mengembalikan buku? ";
+        cin >> tlt;
+        int denda = 50000 * tlt;
+        cout << " Jadi total denda yang harus anda bayar sebesar Rp. " << denda << endl;
+    }
+}
+
+void bukti_peminjaman(int pnjm, string tglKm) {
+    time_t now = time(0);
+    tm *timeinfo = localtime(&now);
+    char tgl[80];
+    strftime(tgl, sizeof(tgl), "%d-%m-%Y", timeinfo);
+
+    cout << " ************************** SIBUKU ************************** \\n";
+    cout << " *************** Struck Bukti Peminjaman Buku *************** \\n";
+    cout << " Nama                 : " << mjn.nama << endl;
+    cout << " NIM                  : " << mjn.nim << endl;
+    cout << " Fakultas             : " << mjn.fkl << endl;
+    cout << " Buku Yang Dipinjam   : " << pnjm << endl;
+    cout << " Tanggal Peminjaman   : " << tgl << endl;
+    cout << "        Tanggal Pengembalian H+7 Setelah Tanggal Peminjaman\\n";
+}
+
+int main() {
+    int plh, pnjm;
+    string tglKm;
+    cout << " Nama: "; getline(cin, mjn.nama);
+    cout << " NIM: "; getline(cin, mjn.nim);
+    cout << " Fakultas: "; getline(cin, mjn.fkl);
+
+    awal:
+    system("cls");
+    cout << " 1. Daftar Buku\\n 2. Pengembalian Buku\\n 3. Bukti Peminjaman\\n 4. Exit\\n";
+    cout << " Masukkan Pilihan Anda : ";
+    cin >> plh;
+
+    switch (plh) {
+        case 1:
+            cout << " Berapa Buku Yang Ingin Dipinjam : ";
+            cin >> pnjm;
+            daftar_buku(pnjm);
+            goto awal;
+        case 2:
+            pengembalian_buku();
+            system("pause");
+            goto awal;
+        case 3:
+            bukti_peminjaman(pnjm, tglKm);
+            break;
+        case 4:
+            cout << " ********** Terima Kasih Telah Menggunakan Aplikasi SIBUKU ********** \\n";
+            break;
+        default:
+            goto awal;
+    }
+    return 0;
+}`,
+                v1: `#include <iostream>
+using namespace std;
+
+int main (){
+	int plh, pnjm, pil, tlt, konfirm;
+	string tgl, tglKm, tglSk;
+	
+	struct peminjaman {
+		string nama;
+		string nim;
+		string fkl;
+	};
+	peminjaman mjn;
+	
+	struct kode{
+		int p;
+	};
+	kode buku;
+	
+	cout << " =============================================== \\n";
+	cout << " =       SELAMAT DATANG DI APLIKASI SIBUKU     = \\n";
+	cout << " = ============================================= \\n";
+	
+	cout << " Nama: ";     getline (cin, mjn.nama);
+	cout << " NIM: ";      getline (cin, mjn.nim);
+	cout << " Fakultas: "; getline (cin, mjn.fkl);
+		
+	awal:
+	system ("cls");	
+	cout << " Apa Yang Anda Perlukan: \\n ";
+	cout << " 1. Daftar Buku \\n  2. Pengembalian Buku \\n  3. Bukti Peminjaman \\n  4. Exit \\n ";
+	cout << " Masukkan Pilihan Anda : ";
+	cin >> plh;
+	
+	switch(plh){
+		case 1:
+			system ("cls");
+			cout << " 001. Science and Technology \\n 002. Rekayasa Perangkat Lunak \\n 003. Sistem Jaringan Komputer \\n 004. Strategi Memahami Python \\n 005. Ichtyologi \\n 006. Bisnis Marketing \\n 007. Accounting \\n 000. Back \\n";
+			cout << " Berapa Buku Yang Ingin Dipinjam : ";
+			cin >> pnjm;
+			for (int p = 0; p < pnjm; p++){
+				cout << " Masukkan Kode Buku Pilihan Ke - " << p + 1 << " : ";
+				cin >> buku.p;
+			}
+			goto awal;
+		break;
+		
+		case 2:
+			system ("cls");
+			cout << " Masukkan Tanggal Peminjaman : "; cin.ignore (); getline (cin, tgl);
+			cout << " Masukkan Tanggal Pengembalian : "; getline (cin, tglKm);
+			cout << " Masukkan Tanggal Sekarang : "; getline (cin, tglSk);
+		
+			if (tglKm == tglSk){
+				cout << " Terima Kasih Telah Mengembalikan Buku Tepat Waktu " << endl;
+			} else if(tglKm >= tglSk){
+				cout << " Terima Kasih Telah Mengembalikan Buku Lebih Cepat " << endl;
+			} else {
+				cout << " ANDA TERLAMBAT MENGEMBALIKAN BUKU, DENDA Rp 50.000 / HARI\\n";
+				cout << " Berapa hari anda terlambat mengembalikan buku? ";
+				cin >> tlt;
+				int denda = 50000 * tlt;
+				cout << " Jadi total denda yang harus anda bayar sebesar Rp. " << denda << endl;
+			}
+			system ("pause");
+			goto awal;
+		break;
+		
+		case 3:
+			system ("cls");
+			cout << " ************************** SIBUKU ************************** \\n";
+			cout << " *************** Struck Bukti Peminjaman Buku **************** \\n";
+			cout << " Nama                 : " << mjn.nama << endl;
+			cout << " NIM                  : " << mjn.nim << endl;
+			cout << " Fakultas             : " << mjn.fkl << endl;
+			cout << " Buku Yang Dipinjam   : " << pnjm << endl;
+			cout << " Tanggal Peminjaman   : " << tgl << endl;
+			cout << " Tanggal Pengembalian : " << tglKm << endl;
+		break;
+		
+		case 4:
+			cout << " ********** Terima Kasih Telah Menggunakan Aplikasi SIBUKU ********** \\n";
+		break;
+		
+		default:
+			goto awal;
+		break;
+	}
+	return 0;
+}`,
+                output: `[1] daftar_buku(3) — Input: [405, 102, 218] -> Bubble Sort (Ascending)
+Masukkan Kode Buku Pilihan Ke - 1 : 405
+Masukkan Kode Buku Pilihan Ke - 2 : 102
+Masukkan Kode Buku Pilihan Ke - 3 : 218
+Buku yang dipinjam: 102 218 405
+
+[2] pengembalian_buku() — Contoh Kasus Keterlambatan (2 Hari)
+ANDA TERLAMBAT MENGEMBALIKAN BUKU, DENDA Rp 50.000 / HARI
+Berapa hari anda terlambat mengembalikan buku? 2
+Jadi total denda yang harus anda bayar sebesar Rp. 100000
+
+[3] bukti_peminjaman(3, ...) — Struck Bukti Peminjaman Buku
+************************** SIBUKU **************************
+*************** Struck Bukti Peminjaman Buku ***************
+Nama                 : Thiflah Sa'diyah Alma Sholihah
+NIM                  : 670522xxxx
+Fakultas             : Fakultas Ilmu Terapan
+Buku Yang Dipinjam   : 3
+Tanggal Peminjaman   : 26-11-2026
+       Tanggal Pengembalian H+7 Setelah Tanggal Peminjaman`
+            };
+
+            const colorDetectionCode = `import cv2
+import numpy as np
+
+
+# Fungsi untuk mendeteksi warna
+def detect_color(hsv_image, lower_range, upper_range, color_name):
+    mask = cv2.inRange(hsv_image, lower_range, upper_range)
+    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+
+    for contour in contours:
+        area = cv2.contourArea(contour)
+        if area > 100:  # Hanya mendeteksi benda dengan area minimal 100 piksel
+            cv2.drawContours(frame, [contour], 0, (0, 255, 0), 2)
+            cv2.putText(frame, color_name, (contour[0][0][0], contour[0][0][1]), cv2.FONT_HERSHEY_SIMPLEX, 0.7,
+                        (0, 255, 0), 2)
+
+
+# Inisialisasi kamera
+cap = cv2.VideoCapture(0)
+
+while True:
+    # Ambil frame dari kamera
+    ret, frame = cap.read()
+
+    if not ret:
+        break
+
+    # Ubah ruang warna dari BGR ke HSV
+    frame_hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)
+
+    # Definisikan range warna yang akan dideteksi
+    lower_red = np.array([0, 100, 100])
+    upper_red = np.array([10, 255, 255])
+    lower_yellow = np.array([20, 100, 100])
+    upper_yellow = np.array([30, 255, 255])
+    lower_green = np.array([50, 100, 100])
+    upper_green = np.array([70, 255, 255])
+    lower_blue = np.array([90, 100, 100])
+    upper_blue = np.array([120, 255, 255])
+    lower_black = np.array([0, 0, 0])
+    upper_black = np.array([180, 255, 30])
+    lower_white = np.array([0, 0, 200])
+    upper_white = np.array([180, 30, 255])
+
+    # Panggil fungsi detect_color untuk setiap range warna
+    detect_color(frame_hsv, lower_red, upper_red, "Red")
+    detect_color(frame_hsv, lower_yellow, upper_yellow, "Yellow")
+    detect_color(frame_hsv, lower_green, upper_green, "Green")
+    detect_color(frame_hsv, lower_blue, upper_blue, "Blue")
+    detect_color(frame_hsv, lower_black, upper_black, "Black")
+    detect_color(frame_hsv, lower_white, upper_white, "White")
+
+    # Tampilkan frame dengan kotak dan teks warna yang dideteksi
+    cv2.imshow("Color Detection", frame)
+
+    # Tunggu tombol 'q' untuk keluar dari program
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+# Tutup kamera dan jendela
+cap.release()
+cv2.destroyAllWindows()`;
+
+            const colorRangeMeta = {
+                Red: "Active Target: Red | Mask HSV [0..10, 100..255, 100..255] | Contour area > 100 px",
+                Yellow: "Active Target: Yellow | Mask HSV [20..30, 100..255, 100..255] | Contour area > 100 px",
+                Green: "Active Target: Green | Mask HSV [50..70, 100..255, 100..255] | Contour area > 100 px",
+                Blue: "Active Target: Blue | Mask HSV [90..120, 100..255, 100..255] | Contour area > 100 px",
+                Black: "Active Target: Black | Mask HSV [0..180, 0..255, 0..30] | Contour area > 100 px",
+                White: "Active Target: White | Mask HSV [0..180, 0..30, 200..255] | Contour area > 100 px"
+            };
+
+            const neiraQueries = {
+                ddl: `-- 1. Buat & gunakan database Tubes
+CREATE DATABASE Tubes;
+USE tubes;
+
+-- 2. Buat tabel utama beserta Primary Key
+CREATE TABLE Pengurus_Kost(
+    ID_Pengurus char(20),
+    Nama_Pengurus varchar(20),
+    Jabatan char(20),
+    Alamat varchar(30),
+    Gaji bigint(12),
+    Primary Key (ID_Pengurus)
+);
+
+CREATE TABLE Kamar_Kost(
+    Tipe_Kamar varchar(20),
+    Ukuran varchar(20),
+    Fasilitas_Kamar char(20),
+    Harga bigint(12),
+    Sistem_Pembayaran varchar(20),
+    Primary Key (Tipe_Kamar)
+);
+
+CREATE TABLE Penyewa_Kost(
+    Nama varchar(20),
+    Jumlah_Orang char(15),
+    Umur varchar(10),
+    Asal_Daerah varchar(20),
+    Primary Key (Nama)
+);
+
+CREATE TABLE Gedung(
+    ID_Gedung varchar(10),
+    Alamat varchar(20),
+    Tipe_Gedung varchar(10),
+    Primary Key (ID_Gedung)
+);
+
+-- 3. Tambah kolom relasi & Foreign Key constraints
+ALTER TABLE Pengurus_Kost ADD Tipe_Kamar varchar(20);
+ALTER TABLE Kamar_Kost ADD ID_Pengurus char(20);
+ALTER TABLE Kamar_Kost ADD ID_Gedung varchar(20);
+ALTER TABLE Kamar_Kost ADD Nama varchar(20);
+
+ALTER TABLE Kamar_Kost ADD
+    foreign key (ID_Pengurus) references Pengurus_Kost (ID_Pengurus);
+ALTER TABLE Kamar_Kost ADD
+    foreign key (ID_Gedung) references Gedung (ID_Gedung);
+ALTER TABLE Kamar_Kost ADD
+    foreign key (Nama) references Penyewa_Kost (Nama);
+ALTER TABLE Pengurus_Kost ADD
+    foreign key (Tipe_Kamar) references Kamar_Kost (Tipe_Kamar);`,
+
+                desc: `-- Struktur tabel hasil DESC di MariaDB (tubes)
+
+-- 1. pengurus_kost (PK: ID_Pengurus | MUL: Tipe_Kamar)
+-- Field: ID_Pengurus char(20), Nama_Pengurus varchar(20), Jabatan char(20),
+--        Alamat varchar(30), Gaji bigint(12), Tipe_Kamar varchar(20)
+
+-- 2. gedung (PK: ID_Gedung)
+-- Field: ID_Gedung varchar(10), Alamat varchar(20), Tipe_Gedung varchar(10)
+
+-- 3. kamar_kost (PK: Tipe_Kamar | UNI/MUL: ID_Pengurus, ID_Gedung, Nama)
+-- Field: Tipe_Kamar varchar(20), Ukuran varchar(20), Fasilitas_Kamar char(20),
+--        Harga bigint(12), Sistem_Pembayaran varchar(20), ID_Pengurus char(20),
+--        ID_Gedung varchar(20), Nama varchar(20)
+
+-- 4. penyewa_kost (PK: Nama)
+-- Field: Nama varchar(20), Jumlah_Orang char(15), Umur varchar(10), Asal_Daerah varchar(20)
+
+-- Catatan saat INSERT:
+-- ERROR 1452 (23000) muncul saat insert ke Pengurus_Kost karena nilai Tipe_Kamar
+-- ('A,B,C' / 'B,C') belum tersedia di tabel parent kamar_kost (Foreign Key constraint).`
+            };
+
+            const sibukuCodeBlock = document.getElementById('sibukuCodeBlock');
+            const sibukuVersionDesc = document.getElementById('sibukuVersionDesc');
+            const colorCodeBlock = document.getElementById('colorCodeBlock');
+            const neiraCodeBlock = document.getElementById('neiraCodeBlock');
+            if (sibukuCodeBlock) sibukuCodeBlock.textContent = sibukuCodes.v2;
+            if (colorCodeBlock) colorCodeBlock.textContent = colorDetectionCode;
+            if (neiraCodeBlock) neiraCodeBlock.textContent = neiraQueries.ddl;
+
+            // 3. Production-Accurate SIPEKA Telemetry Simulator
+            const earSlider = document.getElementById('earSlider');
+            const marSlider = document.getElementById('marSlider');
+            const tiltSlider = document.getElementById('tiltSlider');
+
+            const earValText = document.getElementById('earValText');
+            const marValText = document.getElementById('marValText');
+            const tiltValText = document.getElementById('tiltValText');
+
+            const earTimerLabel = document.getElementById('earTimerLabel');
+            const marTimerLabel = document.getElementById('marTimerLabel');
+            const tiltTimerLabel = document.getElementById('tiltTimerLabel');
+
+            const simStatusBadge = document.getElementById('simStatusBadge');
+            const alertReasonText = document.getElementById('alertReasonText');
+            const jsonPayloadPreview = document.getElementById('jsonPayloadPreview');
+
+            const faceHeadGroup = document.getElementById('faceHeadGroup');
+            const eyeLeftUpper = document.getElementById('eyeLeftUpper');
+            const eyeLeftLower = document.getElementById('eyeLeftLower');
+            const eyeRightUpper = document.getElementById('eyeRightUpper');
+            const eyeRightLower = document.getElementById('eyeRightLower');
+            const mouthUpper = document.getElementById('mouthUpper');
+            const mouthLower = document.getElementById('mouthLower');
+
+            const simEyeBtn = document.getElementById('simEyeBtn');
+            const simYawnBtn = document.getElementById('simYawnBtn');
+
+            const EAR_THRESH = 0.25;
+            const MAR_THRESH = 0.15;
+            const HEAD_TILT_THRESH = 15;
+            const EYE_DROWSY_DURATION = 3.0;
+            const MOUTH_DROWSY_DURATION = 5.0;
+            const HEAD_TILT_DROWSY_DURATION = 60.0;
+
+            let eyeSec = 0.0;
+            let mouthSec = 0.0;
+            let tiltSec = 0.0;
+            let activeSim = null;
+
+            function updateSipekaTelemetry() {
+                if (!earSlider || !marSlider || !tiltSlider) return;
+
+                const ear = parseFloat(earSlider.value);
+                const mar = parseFloat(marSlider.value);
+                const tilt = parseFloat(tiltSlider.value);
+
+                earValText.textContent = ear.toFixed(2);
+                marValText.textContent = mar.toFixed(2);
+                tiltValText.textContent = `${tilt}°`;
+
+                if (faceHeadGroup) faceHeadGroup.setAttribute('transform', `rotate(${tilt} 90 47)`);
+
+                const eyeNorm = Math.max(0, Math.min(1, (ear - 0.10) / 0.30));
+                const eyeOffset = 1.5 + eyeNorm * 13;
+                if (eyeLeftUpper) eyeLeftUpper.setAttribute('d', `M 42 36 Q 60 ${(36 - eyeOffset).toFixed(1)} 78 36`);
+                if (eyeLeftLower) eyeLeftLower.setAttribute('d', `M 42 36 Q 60 ${(36 + eyeOffset).toFixed(1)} 78 36`);
+                if (eyeRightUpper) eyeRightUpper.setAttribute('d', `M 102 36 Q 120 ${(36 - eyeOffset).toFixed(1)} 138 36`);
+                if (eyeRightLower) eyeRightLower.setAttribute('d', `M 102 36 Q 120 ${(36 + eyeOffset).toFixed(1)} 138 36`);
+
+                const mouthNorm = Math.max(0, Math.min(1, (mar - 0.05) / 0.35));
+                const mouthOffset = 2 + mouthNorm * 14;
+                if (mouthUpper) mouthUpper.setAttribute('d', `M 66 68 Q 90 ${(68 - mouthOffset * 0.4).toFixed(1)} 114 68`);
+                if (mouthLower) mouthLower.setAttribute('d', `M 66 68 Q 90 ${(68 + mouthOffset).toFixed(1)} 114 68`);
+
+                if (ear >= EAR_THRESH) eyeSec = 0.0;
+                if (mar <= MAR_THRESH) mouthSec = 0.0;
+                if (Math.abs(tilt) <= HEAD_TILT_THRESH) tiltSec = 0.0;
+
+                earTimerLabel.textContent = `${eyeSec.toFixed(1)}s / 3.0s`;
+                marTimerLabel.textContent = `${mouthSec.toFixed(1)}s / 5.0s`;
+                tiltTimerLabel.textContent = `${tiltSec.toFixed(1)}s / 60.0s`;
+
+                const eyeAlert = ear < EAR_THRESH && eyeSec >= EYE_DROWSY_DURATION;
+                const mouthAlert = mar > MAR_THRESH && mouthSec >= MOUTH_DROWSY_DURATION;
+                const tiltAlert = Math.abs(tilt) > HEAD_TILT_THRESH && tiltSec >= HEAD_TILT_DROWSY_DURATION;
+                const isDrowsy = eyeAlert || mouthAlert || tiltAlert;
+
+                const reasons = [];
+                if (eyeAlert) reasons.push('Mata Tertutup: MENGANTUK!');
+                if (mouthAlert) reasons.push('Menguap: MENGANTUK!');
+                if (tiltAlert) reasons.push('Kepala Miring: MENGANTUK!');
+
+                if (isDrowsy) {
+                    simStatusBadge.textContent = 'MENGANTUK! (ALARM)';
+                    simStatusBadge.className = 'ear-status alert';
+                    alertReasonText.textContent = reasons.join(' • ');
+                    alertReasonText.className = 'alert-reason danger';
+                } else if (ear < EAR_THRESH || mar > MAR_THRESH || Math.abs(tilt) > HEAD_TILT_THRESH) {
+                    simStatusBadge.textContent = 'MONITORING TIMER...';
+                    simStatusBadge.className = 'ear-status warn';
+                    alertReasonText.textContent = 'Threshold crossed — counting duration...';
+                    alertReasonText.className = 'alert-reason';
+                } else {
+                    simStatusBadge.textContent = 'PENGEMUDI AMAN';
+                    simStatusBadge.className = 'ear-status normal';
+                    alertReasonText.textContent = 'Condition: Normal alertness';
+                    alertReasonText.className = 'alert-reason';
+                }
+
+                const payload = {
+                    driver_id: "Driver",
+                    eye_state: ear < EAR_THRESH ? "Closed" : "Open",
+                    mouth_state: mar > MAR_THRESH ? "Open" : "Closed",
+                    head_pose: Math.abs(tilt) > HEAD_TILT_THRESH ? "Tilted" : "Normal",
+                    yawning: mar > MAR_THRESH,
+                    drowsiness_status: isDrowsy ? "Drowsy" : "Normal"
+                };
+                if (jsonPayloadPreview) jsonPayloadPreview.textContent = JSON.stringify(payload);
+            }
+
+            if (earSlider && marSlider && tiltSlider) {
+                updateSipekaTelemetry();
+
+                earSlider.addEventListener('input', () => {
+                    if (activeSim) { clearInterval(activeSim); activeSim = null; }
+                    eyeSec = parseFloat(earSlider.value) < EAR_THRESH ? EYE_DROWSY_DURATION : 0.0;
+                    updateSipekaTelemetry();
+                });
+
+                marSlider.addEventListener('input', () => {
+                    if (activeSim) { clearInterval(activeSim); activeSim = null; }
+                    mouthSec = parseFloat(marSlider.value) > MAR_THRESH ? MOUTH_DROWSY_DURATION : 0.0;
+                    updateSipekaTelemetry();
+                });
+
+                tiltSlider.addEventListener('input', () => {
+                    if (activeSim) { clearInterval(activeSim); activeSim = null; }
+                    tiltSec = Math.abs(parseFloat(tiltSlider.value)) > HEAD_TILT_THRESH ? HEAD_TILT_DROWSY_DURATION : 0.0;
+                    updateSipekaTelemetry();
+                });
+            }
+
+            if (simEyeBtn) {
+                simEyeBtn.addEventListener('click', () => {
+                    if (activeSim) clearInterval(activeSim);
+                    earSlider.value = "0.16";
+                    marSlider.value = "0.10";
+                    tiltSlider.value = "0";
+                    eyeSec = 0.0;
+                    updateSipekaTelemetry();
+
+                    activeSim = setInterval(() => {
+                        eyeSec = Math.min(3.5, eyeSec + 0.2);
+                        updateSipekaTelemetry();
+                        if (eyeSec >= 3.4) {
+                            clearInterval(activeSim);
+                            activeSim = null;
+                        }
+                    }, 150);
+                });
+            }
+
+            if (simYawnBtn) {
+                simYawnBtn.addEventListener('click', () => {
+                    if (activeSim) clearInterval(activeSim);
+                    earSlider.value = "0.28";
+                    marSlider.value = "0.32";
+                    tiltSlider.value = "0";
+                    mouthSec = 0.0;
+                    updateSipekaTelemetry();
+
+                    activeSim = setInterval(() => {
+                        mouthSec = Math.min(5.5, mouthSec + 0.25);
+                        updateSipekaTelemetry();
+                        if (mouthSec >= 5.4) {
+                            clearInterval(activeSim);
+                            activeSim = null;
+                        }
+                    }, 150);
+                });
+            }
+
+            // 4. Modals Logic
+            const talkModal = document.getElementById('talkModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalEmailBtn = document.getElementById('modalEmailBtn');
+            const lineFollowerModal = document.getElementById('lineFollowerModal');
+            const sibukuModal = document.getElementById('sibukuModal');
+            const colorModal = document.getElementById('colorModal');
+            const neiraModal = document.getElementById('neiraModal');
+            const flipflopModal = document.getElementById('flipflopModal');
+
+            function openTalkModal(track) {
+                if (!talkModal || !modalTitle || !modalEmailBtn) return;
+                modalTitle.textContent = track;
+                const subject = encodeURIComponent(`Opportunity / Discussion: ${track}`);
+                const body = encodeURIComponent(
+                    `Hi Thiflah,\n\nI reviewed your portfolio and would like to connect regarding ${track}.\n\nBest regards,`
+                );
+                modalEmailBtn.href = `mailto:difla78@gmail.com?subject=${subject}&body=${body}`;
+                talkModal.classList.add('open');
+                talkModal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function openModal(modalEl) {
+                if (!modalEl) return;
+                modalEl.classList.add('open');
+                modalEl.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeAllModals() {
+                [talkModal, lineFollowerModal, sibukuModal, colorModal, neiraModal, flipflopModal].forEach(m => {
+                    if (m) {
+                        m.classList.remove('open');
+                        m.setAttribute('aria-hidden', 'true');
+                        m.querySelectorAll('video').forEach(v => v.pause());
+                    }
+                });
+                document.body.style.overflow = '';
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') closeAllModals();
+                if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.talk-card[data-track]')) {
+                    e.preventDefault();
+                    openTalkModal(e.target.getAttribute('data-track'));
+                }
+            });
+
+            // 5. Global Click Delegation
+            document.addEventListener('click', function (e) {
+                const toggleBtn = e.target.closest('#mobileToggle');
+                if (toggleBtn) {
+                    const navMenu = document.getElementById('navMenu');
+                    if (navMenu) navMenu.classList.toggle('open');
+                    return;
+                }
+
+                if (e.target.closest('#navMenu a')) {
+                    const navMenu = document.getElementById('navMenu');
+                    if (navMenu) navMenu.classList.remove('open');
+                }
+
+                const lensBtn = e.target.closest('.lens-btn');
+                if (lensBtn) {
+                    document.querySelectorAll('.lens-btn').forEach(b => b.classList.remove('active'));
+                    lensBtn.classList.add('active');
+                    const key = lensBtn.getAttribute('data-lens');
+                    const headlineEl = document.getElementById('dynamicHeadline');
+                    const pitchEl = document.getElementById('dynamicPitch');
+                    if (lensData[key] && headlineEl && pitchEl) {
+                        headlineEl.textContent = lensData[key].headline;
+                        pitchEl.innerHTML = lensData[key].pitch;
+                    }
+                    return;
+                }
+
+                const careerTab = e.target.closest('.career-tab');
+                if (careerTab) {
+                    document.querySelectorAll('.career-tab').forEach(t => t.classList.remove('active'));
+                    document.querySelectorAll('.career-panel').forEach(p => p.classList.remove('active'));
+                    careerTab.classList.add('active');
+                    const targetId = careerTab.getAttribute('data-target');
+                    const targetPanel = document.getElementById(targetId);
+                    if (targetPanel) targetPanel.classList.add('active');
+                    return;
+                }
+
+                const filterBtn = e.target.closest('#credFilters .filter-btn');
+                if (filterBtn) {
+                    document.querySelectorAll('#credFilters .filter-btn').forEach(b => b.classList.remove('active'));
+                    filterBtn.classList.add('active');
+                    const filter = filterBtn.getAttribute('data-filter');
+                    document.querySelectorAll('#credGrid .cred-card').forEach(card => {
+                        const cat = card.getAttribute('data-category');
+                        card.style.display = (filter === 'all' || cat === filter) ? 'block' : 'none';
+                    });
+                    return;
+                }
+
+                if (e.target.closest('#openLineFollowerModal')) { openModal(lineFollowerModal); return; }
+                if (e.target.closest('#openSibukuModal')) { openModal(sibukuModal); return; }
+                if (e.target.closest('#openColorModal')) { openModal(colorModal); return; }
+                if (e.target.closest('#openNeiraModal')) { openModal(neiraModal); return; }
+                if (e.target.closest('#openFlipflopModal')) { openModal(flipflopModal); return; }
+
+                const lfTabBtn = e.target.closest('.lf-tab-btn');
+                if (lfTabBtn) {
+                    document.querySelectorAll('.lf-tab-btn').forEach(b => b.classList.remove('active'));
+                    lfTabBtn.classList.add('active');
+                    const lfMode = lfTabBtn.getAttribute('data-lf');
+                    const digView = document.getElementById('lfDigitalView');
+                    const anaView = document.getElementById('lfAnalogView');
+                    const descEl = document.getElementById('lineFollowerTabDesc');
+                    if (lineFollowerModal) lineFollowerModal.querySelectorAll('video').forEach(v => v.pause());
+                    if (lfMode === 'digital') {
+                        if (digView) digView.style.display = 'block';
+                        if (anaView) anaView.style.display = 'none';
+                        if (descEl) descEl.textContent = 'Photo & video documentation of the Digital Line Follower (PID + Bluetooth).';
+                    } else {
+                        if (digView) digView.style.display = 'none';
+                        if (anaView) anaView.style.display = 'block';
+                        if (descEl) descEl.textContent = 'Photo & video documentation of the Analog Line Follower (LM324 Comparator).';
+                    }
+                    return;
+                }
+
+                const verBtn = e.target.closest('.sib-ver-btn');
+                if (verBtn) {
+                    document.querySelectorAll('.sib-ver-btn').forEach(b => b.classList.remove('active'));
+                    verBtn.classList.add('active');
+                    const ver = verBtn.getAttribute('data-ver');
+                    if (sibukuCodeBlock && sibukuCodes[ver]) {
+                        sibukuCodeBlock.textContent = sibukuCodes[ver];
+                    }
+                    if (sibukuVersionDesc) {
+                        if (ver === 'v2') {
+                            sibukuVersionDesc.textContent = 'v2.0 (Advanced Semester): Modular procedures, Bubble Sort ascending book codes, <ctime> system timestamps & H+7 return policy.';
+                        } else if (ver === 'v1') {
+                            sibukuVersionDesc.textContent = 'v1.0 (Initial Semester): Core CLI prototype using struct records, switch-case menu branching & manual date entry.';
+                        } else {
+                            sibukuVersionDesc.textContent = 'Sample execution output for Bubble Sort book codes, Rp 50.000/day late fine calculation, and Struck Bukti Peminjaman Buku.';
+                        }
+                    }
+                    return;
+                }
+
+                const clrTabBtn = e.target.closest('.clr-tab-btn');
+                if (clrTabBtn) {
+                    document.querySelectorAll('.clr-tab-btn').forEach(b => b.classList.remove('active'));
+                    clrTabBtn.classList.add('active');
+                    const mode = clrTabBtn.getAttribute('data-clr');
+                    const codeView = document.getElementById('colorCodeView');
+                    const outView = document.getElementById('colorOutputView');
+                    const descEl = document.getElementById('colorTabDesc');
+                    if (mode === 'code') {
+                        if (codeView) codeView.style.display = 'block';
+                        if (outView) outView.style.display = 'none';
+                        if (descEl) descEl.innerHTML = 'Converts camera feed from BGR to HSV, applies color range masks, filters contours &gt; 100 px, and draws bounding contours + labels until <code>q</code> is pressed.';
+                    } else {
+                        if (codeView) codeView.style.display = 'none';
+                        if (outView) outView.style.display = 'block';
+                        if (descEl) descEl.innerHTML = 'Simulated output preview of <code>detect_color()</code> drawing contours and labels for objects above <code>100 px</code> in HSV color space.';
+                    }
+                    return;
+                }
+
+                const clrSampleBtn = e.target.closest('.clr-sample-btn');
+                if (clrSampleBtn) {
+                    document.querySelectorAll('.clr-sample-btn').forEach(b => b.classList.remove('active'));
+                    clrSampleBtn.classList.add('active');
+                    const selectedColor = clrSampleBtn.getAttribute('data-color');
+                    const summaryEl = document.getElementById('colorDetectionSummary');
+                    if (summaryEl && colorRangeMeta[selectedColor]) {
+                        summaryEl.textContent = `${colorRangeMeta[selectedColor]} | Press 'q' to exit`;
+                    }
+                    return;
+                }
+
+                const neiraTabBtn = e.target.closest('.neira-tab-btn');
+                if (neiraTabBtn) {
+                    document.querySelectorAll('.neira-tab-btn').forEach(b => b.classList.remove('active'));
+                    neiraTabBtn.classList.add('active');
+                    const mode = neiraTabBtn.getAttribute('data-neira');
+                    const descEl = document.getElementById('neiraTabDesc');
+                    if (neiraCodeBlock && neiraQueries[mode]) {
+                        neiraCodeBlock.textContent = neiraQueries[mode];
+                    }
+                    if (descEl) {
+                        descEl.textContent = mode === 'ddl'
+                            ? 'DDL schema (CREATE DATABASE, CREATE TABLE, ALTER TABLE & FOREIGN KEY) for database Tubes.'
+                            : 'Column definitions from DESC across all 4 tables and notes on Foreign Key constraint behavior.';
+                    }
+                    return;
+                }
+
+                const card = e.target.closest('.talk-card[data-track]');
+                if (card) {
+                    openTalkModal(card.getAttribute('data-track'));
+                    return;
+                }
+
+                if (
+                    e.target.closest('#closeTalkModal') ||
+                    e.target.closest('#closeLineFollowerModal') ||
+                    e.target.closest('#closeSibukuModal') ||
+                    e.target.closest('#closeColorModal') ||
+                    e.target.closest('#closeNeiraModal') ||
+                    e.target.closest('#closeFlipflopModal') ||
+                    e.target === talkModal ||
+                    e.target === lineFollowerModal ||
+                    e.target === sibukuModal ||
+                    e.target === colorModal ||
+                    e.target === neiraModal ||
+                    e.target === flipflopModal
+                ) {
+                    closeAllModals();
+                }
+            });
+        })();
+    </script>
 </body>
 </html>
