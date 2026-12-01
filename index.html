@@ -154,7 +154,7 @@
                                 <span class="flow-num">1</span>
                                 <div>
                                     <strong>Person & ROI detection</strong>
-                                    <p>YOLOv8n (<code>conf &gt; 0.5</code>) isolates the driver bounding box as a grayscale ROI.</p>
+                                    <p>YOLOv8n (<code>conf &gt; 0.5</code>, class <code>0</code>) isolates the person bounding box as a grayscale ROI.</p>
                                 </div>
                             </div>
                             <div class="flow-item">
@@ -168,14 +168,14 @@
                                 <span class="flow-num">3</span>
                                 <div>
                                     <strong>Multi-modal fatigue decision</strong>
-                                    <p>Triggers when <code>EAR &lt; 0.25</code> (3s), <code>MAR &gt; 0.15</code> (5s), or <code>|Tilt| &gt; 15°</code> (60s).</p>
+                                    <p>Monitors <code>EAR &lt; 0.25</code> (3s), <code>MAR &gt; 0.35</code> (yawning), and <code>|Angle| &gt; 15°</code> (60s).</p>
                                 </div>
                             </div>
                             <div class="flow-item">
                                 <span class="flow-num">4</span>
                                 <div>
                                     <strong>Audio alarm & REST API</strong>
-                                    <p>Plays <code>music.wav</code> via Pygame and dispatches async JSON telemetry to the server.</p>
+                                    <p>Plays <code>music.wav</code> via Pygame mixer and dispatches JSON telemetry in a background thread.</p>
                                 </div>
                             </div>
                         </div>
@@ -196,7 +196,7 @@
                         </div>
 
                         <div class="tech-pills">
-                            <span>Python</span><span>YOLOv8n</span><span>Dlib 68-Landmarks</span><span>OpenCV</span><span>PyTorch</span><span>REST API</span>
+                            <span>Python</span><span>YOLOv8n</span><span>Dlib 68-Landmarks</span><span>OpenCV</span><span>Pygame Mixer</span><span>REST API</span>
                         </div>
                     </div>
 
@@ -207,7 +207,7 @@
                                 <span class="ear-kicker"><i class="fa-solid fa-wave-square"></i> Interactive: SIPEKA Telemetry Simulator</span>
                                 <span class="ear-status normal" id="simStatusBadge">PENGEMUDI AMAN</span>
                             </div>
-                            <p>Test the exact production thresholds from the Python pipeline (<code>EAR &lt; 0.25</code> for 3.0s, <code>MAR &gt; 0.15</code> for 5.0s, <code>|Angle| &gt; 15°</code> for 60s).</p>
+                            <p>Test the thresholds from the Python pipeline (<code>EAR &lt; 0.25</code> for 3.0s, <code>MAR &gt; 0.35</code>, <code>|Head Angle| &gt; 15°</code> for 60.0s).</p>
                         </div>
 
                         <!-- Live OpenCV Frame Preview -->
@@ -227,9 +227,9 @@
                             </div>
                             <div class="telemetry-readout">
                                 <div>EAR: <strong id="earValText">0.30</strong> <small>(thresh &lt; 0.25)</small></div>
-                                <div>MAR: <strong id="marValText">0.10</strong> <small>(thresh &gt; 0.15)</small></div>
-                                <div>Head Tilt: <strong id="tiltValText">0°</strong> <small>(thresh &gt; 15°)</small></div>
-                                <div class="alert-reason" id="alertReasonText">Condition: Normal alertness</div>
+                                <div>MAR: <strong id="marValText">0.15</strong> <small>(thresh &gt; 0.35)</small></div>
+                                <div>Head Angle: <strong id="tiltValText">0°</strong> <small>(thresh &gt; 15°)</small></div>
+                                <div class="alert-reason" id="alertReasonText">Status: PENGEMUDI AMAN</div>
                             </div>
                         </div>
 
@@ -246,14 +246,14 @@
                             <div class="control-row">
                                 <div class="slider-header">
                                     <label for="marSlider">MAR (Mouth Aspect Ratio)</label>
-                                    <span id="marTimerLabel">0.0s / 5.0s</span>
+                                    <span id="marTimerLabel">MAR &gt; 0.35</span>
                                 </div>
-                                <input type="range" id="marSlider" min="0.05" max="0.40" step="0.01" value="0.10">
+                                <input type="range" id="marSlider" min="0.05" max="0.60" step="0.01" value="0.15">
                             </div>
 
                             <div class="control-row">
                                 <div class="slider-header">
-                                    <label for="tiltSlider">Head Tilt Angle (°)</label>
+                                    <label for="tiltSlider">Head Angle (°)</label>
                                     <span id="tiltTimerLabel">0.0s / 60.0s</span>
                                 </div>
                                 <input type="range" id="tiltSlider" min="-30" max="30" step="1" value="0">
@@ -266,7 +266,7 @@
                                 <i class="fa-solid fa-eye-slash"></i> Simulate Closed Eyes (3s)
                             </button>
                             <button type="button" class="microsleep-btn secondary" id="simYawnBtn">
-                                <i class="fa-solid fa-face-tired"></i> Simulate Yawn (5s)
+                                <i class="fa-solid fa-face-tired"></i> Simulate Yawn (MAR &gt; 0.35)
                             </button>
                         </div>
 
@@ -1420,7 +1420,6 @@ ALTER TABLE Pengurus_Kost ADD
             const tiltValText = document.getElementById('tiltValText');
 
             const earTimerLabel = document.getElementById('earTimerLabel');
-            const marTimerLabel = document.getElementById('marTimerLabel');
             const tiltTimerLabel = document.getElementById('tiltTimerLabel');
 
             const simStatusBadge = document.getElementById('simStatusBadge');
@@ -1439,14 +1438,12 @@ ALTER TABLE Pengurus_Kost ADD
             const simYawnBtn = document.getElementById('simYawnBtn');
 
             const EAR_THRESH = 0.25;
-            const MAR_THRESH = 0.15;
+            const MAR_THRESH = 0.35;
             const HEAD_TILT_THRESH = 15;
             const EYE_DROWSY_DURATION = 3.0;
-            const MOUTH_DROWSY_DURATION = 5.0;
             const HEAD_TILT_DROWSY_DURATION = 60.0;
 
             let eyeSec = 0.0;
-            let mouthSec = 0.0;
             let tiltSec = 0.0;
             let activeSim = null;
 
@@ -1470,21 +1467,19 @@ ALTER TABLE Pengurus_Kost ADD
                 if (eyeRightUpper) eyeRightUpper.setAttribute('d', `M 102 36 Q 120 ${(36 - eyeOffset).toFixed(1)} 138 36`);
                 if (eyeRightLower) eyeRightLower.setAttribute('d', `M 102 36 Q 120 ${(36 + eyeOffset).toFixed(1)} 138 36`);
 
-                const mouthNorm = Math.max(0, Math.min(1, (mar - 0.05) / 0.35));
-                const mouthOffset = 2 + mouthNorm * 14;
-                if (mouthUpper) mouthUpper.setAttribute('d', `M 66 68 Q 90 ${(68 - mouthOffset * 0.4).toFixed(1)} 114 68`);
+                const mouthNorm = Math.max(0, Math.min(1, (mar - 0.05) / 0.55));
+                const mouthOffset = 2 + mouthNorm * 16;
+                if (mouthUpper) mouthUpper.setAttribute('d', `M 66 68 Q 90 ${(68 - mouthOffset * 0.45).toFixed(1)} 114 68`);
                 if (mouthLower) mouthLower.setAttribute('d', `M 66 68 Q 90 ${(68 + mouthOffset).toFixed(1)} 114 68`);
 
                 if (ear >= EAR_THRESH) eyeSec = 0.0;
-                if (mar <= MAR_THRESH) mouthSec = 0.0;
                 if (Math.abs(tilt) <= HEAD_TILT_THRESH) tiltSec = 0.0;
 
                 earTimerLabel.textContent = `${eyeSec.toFixed(1)}s / 3.0s`;
-                marTimerLabel.textContent = `${mouthSec.toFixed(1)}s / 5.0s`;
                 tiltTimerLabel.textContent = `${tiltSec.toFixed(1)}s / 60.0s`;
 
                 const eyeAlert = ear < EAR_THRESH && eyeSec >= EYE_DROWSY_DURATION;
-                const mouthAlert = mar > MAR_THRESH && mouthSec >= MOUTH_DROWSY_DURATION;
+                const mouthAlert = mar > MAR_THRESH;
                 const tiltAlert = Math.abs(tilt) > HEAD_TILT_THRESH && tiltSec >= HEAD_TILT_DROWSY_DURATION;
                 const isDrowsy = eyeAlert || mouthAlert || tiltAlert;
 
@@ -1498,7 +1493,7 @@ ALTER TABLE Pengurus_Kost ADD
                     simStatusBadge.className = 'ear-status alert';
                     alertReasonText.textContent = reasons.join(' • ');
                     alertReasonText.className = 'alert-reason danger';
-                } else if (ear < EAR_THRESH || mar > MAR_THRESH || Math.abs(tilt) > HEAD_TILT_THRESH) {
+                } else if (ear < EAR_THRESH || Math.abs(tilt) > HEAD_TILT_THRESH) {
                     simStatusBadge.textContent = 'MONITORING TIMER...';
                     simStatusBadge.className = 'ear-status warn';
                     alertReasonText.textContent = 'Threshold crossed — counting duration...';
@@ -1506,7 +1501,7 @@ ALTER TABLE Pengurus_Kost ADD
                 } else {
                     simStatusBadge.textContent = 'PENGEMUDI AMAN';
                     simStatusBadge.className = 'ear-status normal';
-                    alertReasonText.textContent = 'Condition: Normal alertness';
+                    alertReasonText.textContent = 'Status: PENGEMUDI AMAN';
                     alertReasonText.className = 'alert-reason';
                 }
 
@@ -1532,7 +1527,6 @@ ALTER TABLE Pengurus_Kost ADD
 
                 marSlider.addEventListener('input', () => {
                     if (activeSim) { clearInterval(activeSim); activeSim = null; }
-                    mouthSec = parseFloat(marSlider.value) > MAR_THRESH ? MOUTH_DROWSY_DURATION : 0.0;
                     updateSipekaTelemetry();
                 });
 
@@ -1547,7 +1541,7 @@ ALTER TABLE Pengurus_Kost ADD
                 simEyeBtn.addEventListener('click', () => {
                     if (activeSim) clearInterval(activeSim);
                     earSlider.value = "0.16";
-                    marSlider.value = "0.10";
+                    marSlider.value = "0.15";
                     tiltSlider.value = "0";
                     eyeSec = 0.0;
                     updateSipekaTelemetry();
@@ -1565,21 +1559,11 @@ ALTER TABLE Pengurus_Kost ADD
 
             if (simYawnBtn) {
                 simYawnBtn.addEventListener('click', () => {
-                    if (activeSim) clearInterval(activeSim);
-                    earSlider.value = "0.28";
-                    marSlider.value = "0.32";
+                    if (activeSim) { clearInterval(activeSim); activeSim = null; }
+                    earSlider.value = "0.30";
+                    marSlider.value = "0.42";
                     tiltSlider.value = "0";
-                    mouthSec = 0.0;
                     updateSipekaTelemetry();
-
-                    activeSim = setInterval(() => {
-                        mouthSec = Math.min(5.5, mouthSec + 0.25);
-                        updateSipekaTelemetry();
-                        if (mouthSec >= 5.4) {
-                            clearInterval(activeSim);
-                            activeSim = null;
-                        }
-                    }, 150);
                 });
             }
 
