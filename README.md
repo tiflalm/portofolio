@@ -1,4 +1,4 @@
-# Thiflah Sa'diyah Alma Sholihah — Interactive Portfolio
+# Thiflah Sa'diyah Alma Sholihah — Portfolio
 
 Interactive engineering & IT portfolio hosted on GitHub Pages (`https://tiflalm.github.io/profile/`), highlighting experience across **IT & Streaming Support**, **IT Infrastructure & Networking**, **Smart Building & Electrical Systems**, and **Computer Vision & Applied AI**.
 
